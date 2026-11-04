@@ -1,0 +1,1 @@
+<workout_file><author>Polarized.cc</author><name>Zone 1 Climb Sim</name><sportType>bike</sportType><tags><tag name="POLARIZED"/></tags><workout><Warmup Duration="600" PowerLow="0.385" PowerHigh="0.550"/><SteadyState Duration="3600" Power="0.675"/><Cooldown Duration="300" PowerLow="0.675" PowerHigh="0.500"/></workout></workout_file>

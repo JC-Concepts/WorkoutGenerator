@@ -1,0 +1,1 @@
+<workout_file><author>Polarized.cc</author><name>Recovery Spin (Extended)</name><sportType>bike</sportType><tags><tag name="POLARIZED"/></tags><workout><Warmup Duration="300" PowerLow="0.350" PowerHigh="0.500"/><SteadyState Duration="4800" Power="0.550"/><Cooldown Duration="300" PowerLow="0.550" PowerHigh="0.500"/></workout></workout_file>
