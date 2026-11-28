@@ -43,6 +43,19 @@ def categorize_duration(seconds):
     else:
         return 'greater_90'
 
+def calculate_relative_load(segments, total_duration):
+    """Calculate duration-weighted relative load without assuming a user's FTP."""
+    if total_duration <= 0 or not segments:
+        return 0
+
+    weighted_intensity_squared = sum(
+        segment['duration'] * ((segment['power'] / 100) ** 2)
+        for segment in segments
+        if segment.get('duration', 0) > 0 and segment.get('power') is not None
+    ) / total_duration
+
+    return max(0, round(weighted_intensity_squared * (total_duration / 3600) * 100))
+
 def get_primary_zone(power_values):
     """Determine primary zone based on power values"""
     if not power_values:
@@ -133,7 +146,7 @@ def parse_zwo_file(file_path):
         primary_zone = get_primary_zone([p/100 for p in power_values if p > 0])
         
         avg_power = sum(power_values) / len(power_values) if power_values else 0
-        tss = int(total_duration / 36 * avg_power / 100) if avg_power > 0 else 0
+        relative_load = calculate_relative_load(segments, total_duration)
         
         return {
             'name': name.strip() if name else 'Unknown',
@@ -142,7 +155,7 @@ def parse_zwo_file(file_path):
             'category_xml': category.strip() if category else '',
             'duration_seconds': total_duration,
             'duration_category': categorize_duration(total_duration),
-            'tss': max(0, tss) if tss else 0,
+            'tss': relative_load,
             'primary_zone': primary_zone if primary_zone else 3,
             'avg_power': round(avg_power) if avg_power else 0,
             'segments': segments

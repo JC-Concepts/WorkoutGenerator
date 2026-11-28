@@ -163,7 +163,7 @@ class UIManager {
                     </div>
                     <div class="stat">
                         <span class="stat-value">${workout.tss !== undefined && workout.tss !== null ? workout.tss : 0}</span>
-                        <span class="stat-label">TSS</span>
+                        <span class="stat-label">Load</span>
                     </div>
                 </div>
             </div>
@@ -358,7 +358,7 @@ class UIManager {
     }
 
     /**
-     * Update TSS range label
+     * Update relative-load range label
      */
     updateTSSLabel() {
         const min = document.getElementById('tssMin')?.value || 0;
@@ -366,7 +366,7 @@ class UIManager {
         const label = document.getElementById('tssLabel');
         
         if (label) {
-            label.textContent = `TSS: ${min} - ${max}`;
+            label.textContent = `Load: ${min} - ${max}`;
         }
     }
 }

@@ -8,11 +8,19 @@ A Progressive Web App for discovering cycling workouts and uploading them to Int
 ## Features
 
 - Browse workouts fetched from a GitHub repository (workouts.json + .zwo/.xml files)
-- Filter by duration, workout zone/type, and TSS (Training Stress Score)
+- Filter by duration, workout zone/type, and relative workout load
 - Download any workout file locally
 - Upload workouts directly to Intervals.icu using your API key and athlete ID
 - Works offline via Service Worker caching
 - Auto-updates when new workouts are pushed to the repo
+
+---
+
+## Like this Project?
+
+You can buy me a gel, coffee, or inner tube. Your support helps me further develop on these types of projects.
+
+[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=RE2GQDK8CD2WW)
 
 ---
 
@@ -22,13 +30,20 @@ A Progressive Web App for discovering cycling workouts and uploading them to Int
 2. Use the filters to narrow results:
    - Duration - Less than 30 min, 30-45 min, 45-60 min, 60-90 min, or Greater than 90 min
    - Workout Type (Zone) - Filter by primary zone
-   - TSS Range - Set min/max Training Stress Score
+   - Workout Load - Set a min/max relative load range
 3. Click Search to apply filters
 4. Click Surprise Me for a random workout
 5. Click Reset to clear filters
 6. On any result card:
    - Download - saves the .zwo/.xml file locally
    - Upload to Intervals.icu - sends the workout to your Intervals.icu account (requires API key + athlete ID in Settings)
+
+### Workout Load
+
+The displayed load is a relative estimate calculated from workout duration and
+FTP-relative intensity. It is normalized so that 60 minutes at 100% FTP equals
+100. This allows workouts to be compared consistently without assuming the
+user's personal FTP; it is not athlete-specific Training Stress Score (TSS).
 
 ---
 
