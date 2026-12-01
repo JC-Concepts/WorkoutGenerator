@@ -18,6 +18,6 @@
         <SteadyState Duration="180" PowerLow="0.75" PowerHigh="0.8" />
         <SteadyState Duration="180" PowerLow="0.5" PowerHigh="0.55" />
         <IntervalsT Repeat="5" OnDuration="300" OffDuration="120" OffPower="0.52" OnPower="0.72" />
-        <Cooldown Duration="600" PowerLow="0.5" PowerHigh="0.65" />
+        <Cooldown Duration="600" PowerLow="0.65" PowerHigh="0.5" />
     </workout>
 </workout_file>

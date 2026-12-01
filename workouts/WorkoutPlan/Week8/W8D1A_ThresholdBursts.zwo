@@ -28,6 +28,6 @@
     <SteadyState Duration="110" Power="0.95"/>
     <SteadyState Duration="10" Power="1.25"/>
     <SteadyState Duration="600" Power="0.70"/>
-    <Cooldown Duration="420" PowerLow="0.50" PowerHigh="0.60"/>
+    <Cooldown Duration="420" PowerLow="0.6" PowerHigh="0.5"/>
   </workout>
 </workout_file>

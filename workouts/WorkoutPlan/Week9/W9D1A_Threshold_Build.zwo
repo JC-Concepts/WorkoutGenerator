@@ -6,6 +6,6 @@
   <workout>
     <Warmup Duration="600" PowerLow="0.60" PowerHigh="0.80"/>
     <IntervalsT Repeat="4" OnDuration="480" OffDuration="120" OnPower="0.90" OffPower="0.60"/>
-    <Cooldown Duration="300" PowerLow="0.50" PowerHigh="0.60"/>
+    <Cooldown Duration="300" PowerLow="0.6" PowerHigh="0.5"/>
   </workout>
 </workout_file>

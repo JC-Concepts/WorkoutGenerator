@@ -8,6 +8,6 @@
     <SteadyState Duration="900" Power="0.80"/>
     <SteadyState Duration="180" Power="0.55"/>
     <SteadyState Duration="900" Power="0.82"/>
-    <Cooldown Duration="300" PowerLow="0.50" PowerHigh="0.60"/>
+    <Cooldown Duration="300" PowerLow="0.6" PowerHigh="0.5"/>
   </workout>
 </workout_file>

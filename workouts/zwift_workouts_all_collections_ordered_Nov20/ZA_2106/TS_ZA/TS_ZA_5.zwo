@@ -15,6 +15,6 @@
         <SteadyState Duration="1800" Zone="1" />
         <SteadyState Duration="1500" Zone="2" />
         <SteadyState Duration="1200" Zone="3" />
-        <Cooldown Duration="600" PowerLow="0.45" PowerHigh="0.65" />
+        <Cooldown Duration="600" PowerLow="0.65" PowerHigh="0.45" />
     </workout>
 </workout_file>
