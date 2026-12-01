@@ -1,0 +1,18 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Devedeset Lite</name>
+  <description>32min Zwift workout in 30-60 minutes to burn, 34 stress points, mostly Lactate threshold, with VO2max efforts. Training in the power zone just below your…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.25" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="0.95" OffPower="0.5" Repeat="1" OnCadence="95" OffCadence="85"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1.05" OffPower="0.5" Repeat="1" OnCadence="105" OffCadence="85"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1.15" OffPower="0.5" Repeat="1" OnCadence="115" OffCadence="85"/>
+    <SteadyState Duration="120" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="480" Power="0.9" Cadence="90"/>
+    <SteadyState Duration="180" Power="0.55" Cadence="85"/>
+    <SteadyState Duration="480" Power="0.9" Cadence="80"/>
+    <Cooldown Duration="180" PowerLow="0.55" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

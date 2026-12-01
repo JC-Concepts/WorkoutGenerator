@@ -1,0 +1,27 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>The Rollercoaster</name>
+  <description>1hr 1min Zwift workout in 60-90 minutes to burn, 63 stress points, mostly Endurance and Tempo, with Anaerobic capacity efforts. This Rollercoaster…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.25" PowerHigh="0.75"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="10" Power="1.09"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1" OffPower="0.7" Repeat="5" OnCadence="70" OffCadence="90"/>
+    <SteadyState Duration="30" Power="1.25"/>
+    <SteadyState Duration="20" Power="0.5"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1" OffPower="0.7" Repeat="5" OnCadence="70" OffCadence="90"/>
+    <SteadyState Duration="30" Power="1.25"/>
+    <SteadyState Duration="180" Power="0.4"/>
+    <SteadyState Duration="720" Power="0.88"/>
+    <SteadyState Duration="180" Power="0.4"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1" OffPower="0.7" Repeat="5" OnCadence="70" OffCadence="90"/>
+    <SteadyState Duration="30" Power="1.25"/>
+    <SteadyState Duration="20" Power="0.5"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1" OffPower="0.7" Repeat="5" OnCadence="70" OffCadence="90"/>
+    <SteadyState Duration="30" Power="1.25"/>
+    <Cooldown Duration="410" PowerLow="0.55" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

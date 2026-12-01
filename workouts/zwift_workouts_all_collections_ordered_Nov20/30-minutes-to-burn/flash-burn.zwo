@@ -1,0 +1,58 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Flash Burn</name>
+  <description>27min Zwift workout in 30 minutes to burn, 28 stress points, mostly Endurance, with VO2max efforts. This is the last step before we hit the 30min long…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="240" PowerLow="0.6" PowerHigh="0.7" Cadence="95"/>
+    <SteadyState Duration="40" Power="0.75"/>
+    <SteadyState Duration="20" Power="0.85"/>
+    <SteadyState Duration="10" Power="1"/>
+    <SteadyState Duration="10" Power="0.65"/>
+    <SteadyState Duration="10" Power="1"/>
+    <SteadyState Duration="20" Power="0.85"/>
+    <SteadyState Duration="40" Power="0.75"/>
+    <SteadyState Duration="60" Power="0.65" Cadence="80"/>
+    <SteadyState Duration="40" Power="0.8"/>
+    <SteadyState Duration="20" Power="0.9"/>
+    <SteadyState Duration="10" Power="1.05"/>
+    <SteadyState Duration="10" Power="0.65"/>
+    <SteadyState Duration="10" Power="1.05"/>
+    <SteadyState Duration="20" Power="0.9"/>
+    <SteadyState Duration="40" Power="0.8"/>
+    <SteadyState Duration="60" Power="0.65" Cadence="80"/>
+    <SteadyState Duration="40" Power="0.85"/>
+    <SteadyState Duration="20" Power="0.95"/>
+    <SteadyState Duration="10" Power="1.1"/>
+    <SteadyState Duration="10" Power="0.65"/>
+    <SteadyState Duration="10" Power="1.1"/>
+    <SteadyState Duration="20" Power="0.95"/>
+    <SteadyState Duration="40" Power="0.85"/>
+    <SteadyState Duration="60" Power="0.65" Cadence="80"/>
+    <SteadyState Duration="40" Power="0.75"/>
+    <SteadyState Duration="20" Power="0.85"/>
+    <SteadyState Duration="10" Power="1"/>
+    <SteadyState Duration="10" Power="0.65"/>
+    <SteadyState Duration="10" Power="1"/>
+    <SteadyState Duration="20" Power="0.85"/>
+    <SteadyState Duration="40" Power="0.75"/>
+    <SteadyState Duration="60" Power="0.65" Cadence="80"/>
+    <SteadyState Duration="40" Power="0.8"/>
+    <SteadyState Duration="20" Power="0.9"/>
+    <SteadyState Duration="10" Power="1.05"/>
+    <SteadyState Duration="10" Power="0.65"/>
+    <SteadyState Duration="10" Power="1.05"/>
+    <SteadyState Duration="20" Power="0.9"/>
+    <SteadyState Duration="40" Power="0.8"/>
+    <SteadyState Duration="60" Power="0.65" Cadence="80"/>
+    <SteadyState Duration="40" Power="0.85"/>
+    <SteadyState Duration="20" Power="0.95"/>
+    <SteadyState Duration="10" Power="1.1"/>
+    <SteadyState Duration="10" Power="0.65"/>
+    <SteadyState Duration="10" Power="1.1"/>
+    <SteadyState Duration="20" Power="0.95"/>
+    <SteadyState Duration="40" Power="0.85"/>
+    <Cooldown Duration="180" PowerLow="0.75" PowerHigh="0.65" Cadence="90"/>
+  </workout>
+</workout_file>

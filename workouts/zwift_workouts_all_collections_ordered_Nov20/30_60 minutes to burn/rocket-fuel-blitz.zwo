@@ -1,0 +1,21 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Rocket Fuel Blitz</name>
+  <description>31min Zwift workout in 30-60 minutes to burn, 21 stress points, mostly Endurance, with Anaerobic capacity efforts. Five explosive max-effort sprints with…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="480" PowerLow="0.45" PowerHigh="0.7"/>
+    <SteadyState Duration="20" Power="1.4"/>
+    <SteadyState Duration="120" Power="0.45"/>
+    <SteadyState Duration="20" Power="1.4"/>
+    <SteadyState Duration="120" Power="0.45"/>
+    <SteadyState Duration="20" Power="1.4"/>
+    <SteadyState Duration="120" Power="0.45"/>
+    <SteadyState Duration="20" Power="1.4"/>
+    <SteadyState Duration="120" Power="0.45"/>
+    <SteadyState Duration="20" Power="1.4"/>
+    <SteadyState Duration="120" Power="0.45"/>
+    <Cooldown Duration="660" PowerLow="0.65" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

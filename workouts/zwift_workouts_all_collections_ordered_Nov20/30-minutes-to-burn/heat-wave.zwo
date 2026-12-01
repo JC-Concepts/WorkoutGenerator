@@ -1,0 +1,19 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Heat Wave</name>
+  <description>19min Zwift workout in 30 minutes to burn, 23 stress points, mostly Endurance and Tempo, with Lactate threshold efforts. This workout gets hot in waves.</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="120" PowerLow="0.65" PowerHigh="0.7"/>
+    <IntervalsT OnDuration="40" OffDuration="30" OnPower="0.88" OffPower="0.74" Repeat="4"/>
+    <Ramp Duration="90" PowerLow="0.9" PowerHigh="1"/>
+    <SteadyState Duration="40" Power="0.7"/>
+    <IntervalsT OnDuration="40" OffDuration="20" OnPower="0.88" OffPower="0.74" Repeat="3"/>
+    <Ramp Duration="90" PowerLow="0.9" PowerHigh="1.05"/>
+    <SteadyState Duration="40" Power="0.7"/>
+    <IntervalsT OnDuration="40" OffDuration="10" OnPower="0.88" OffPower="0.74" Repeat="2"/>
+    <Ramp Duration="90" PowerLow="0.92" PowerHigh="1.1"/>
+    <Cooldown Duration="120" PowerLow="0.7" PowerHigh="0.6"/>
+  </workout>
+</workout_file>

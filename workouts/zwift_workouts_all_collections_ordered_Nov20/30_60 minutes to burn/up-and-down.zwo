@@ -1,0 +1,17 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Up and Down</name>
+  <description>35min Zwift workout in 30-60 minutes to burn, 36 stress points, mostly Lactate threshold and Tempo, with VO2max efforts. This workout makes use of…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.4" PowerHigh="1.05"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <Ramp Duration="300" PowerLow="0.7" PowerHigh="1.1"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <Cooldown Duration="300" PowerLow="1.1" PowerHigh="0.7"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <Ramp Duration="300" PowerLow="0.7" PowerHigh="1.1"/>
+    <Cooldown Duration="300" PowerLow="0.7" PowerHigh="0.4"/>
+  </workout>
+</workout_file>

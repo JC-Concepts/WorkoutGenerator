@@ -1,0 +1,32 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Strength + Power</name>
+  <description>45min Zwift workout in Climbing, 53 stress points, mostly Tempo and Lactate threshold, with Anaerobic capacity efforts. Todays ride is 2-blocks of…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="120" Power="0.6"/>
+    <SteadyState Duration="120" Power="0.7"/>
+    <SteadyState Duration="120" Power="0.8"/>
+    <SteadyState Duration="120" Power="0.9"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1.1" OffPower="0.5" Repeat="3"/>
+    <SteadyState Duration="180" Power="0.58"/>
+    <SteadyState Duration="15" Power="1.3"/>
+    <SteadyState Duration="120" Power="1"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="65"/>
+    <SteadyState Duration="30" Power="1.3"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="65"/>
+    <SteadyState Duration="120" Power="1"/>
+    <SteadyState Duration="15" Power="1.3"/>
+    <SteadyState Duration="180" Power="0.58"/>
+    <SteadyState Duration="15" Power="1.3"/>
+    <SteadyState Duration="120" Power="1"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="65"/>
+    <SteadyState Duration="30" Power="1.3"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="65"/>
+    <SteadyState Duration="120" Power="1"/>
+    <SteadyState Duration="15" Power="1.3"/>
+    <SteadyState Duration="300" Power="0.55"/>
+  </workout>
+</workout_file>

@@ -1,0 +1,14 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Lactate Shuttle Short</name>
+  <description>30min Zwift workout in 30 minutes to burn, 43 stress points, mostly Endurance and VO2max, with Anaerobic capacity efforts. Ever heard of lactic acid?</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="480" PowerLow="0.5" PowerHigh="0.75" Cadence="85"/>
+    <SteadyState Duration="180" Power="1.2" Cadence="100"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.7" OffPower="1.1" Repeat="8" OnCadence="85" OffCadence="95"/>
+    <SteadyState Duration="60" Power="1.2" Cadence="100"/>
+    <SteadyState Duration="120" Power="0.5" Cadence="85"/>
+  </workout>
+</workout_file>

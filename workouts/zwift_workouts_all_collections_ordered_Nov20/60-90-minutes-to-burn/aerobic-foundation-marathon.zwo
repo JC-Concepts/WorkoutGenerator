@@ -1,0 +1,18 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Aerobic Foundation Marathon</name>
+  <description>1hr 30min Zwift workout in 60-90 minutes to burn, 69 stress points, mostly Endurance. Four solid blocks of zone 2 work with recovery valleys.</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.45" PowerHigh="0.7"/>
+    <SteadyState Duration="900" Power="0.72"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <SteadyState Duration="900" Power="0.72"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <SteadyState Duration="900" Power="0.72"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <SteadyState Duration="900" Power="0.72"/>
+    <Cooldown Duration="480" PowerLow="0.65" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

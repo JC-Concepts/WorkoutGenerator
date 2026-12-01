@@ -1,0 +1,21 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Sweet Spot</name>
+  <description>55min Zwift workout in Sweet Spot, 60 stress points, mostly Tempo and Lactate threshold, with VO2max efforts. Cycling is about becoming comfortable at…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="180" PowerLow="0.45" PowerHigh="0.6" Cadence="85"/>
+    <SteadyState Duration="60" Power="0.6" Cadence="90"/>
+    <SteadyState Duration="60" Power="0.65" Cadence="95"/>
+    <SteadyState Duration="60" Power="0.81" Cadence="100"/>
+    <SteadyState Duration="60" Power="1.09" Cadence="105"/>
+    <SteadyState Duration="120" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="240" Power="0.95" Cadence="90"/>
+    <SteadyState Duration="180" Power="0.5" Cadence="85"/>
+    <Ramp Duration="1200" PowerLow="0.85" PowerHigh="0.91" Cadence="90"/>
+    <SteadyState Duration="120" Power="0.5" Cadence="85"/>
+    <IntervalsT OnDuration="60" OffDuration="120" OnPower="1" OffPower="0.5" Repeat="5" OnCadence="100" OffCadence="85"/>
+    <Cooldown Duration="120" PowerLow="0.5" PowerHigh="0.4" Cadence="85"/>
+  </workout>
+</workout_file>

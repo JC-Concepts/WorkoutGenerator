@@ -1,0 +1,20 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Alpha</name>
+  <description>30min Zwift workout in 30 minutes to burn, 29 stress points, mostly Endurance and Tempo, with Anaerobic capacity efforts. This workout features a series…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="240" Power="0.4" Cadence="80"/>
+    <SteadyState Duration="240" Power="0.53" Cadence="90"/>
+    <SteadyState Duration="240" Power="0.67" Cadence="100"/>
+    <SteadyState Duration="240" Power="0.8" Cadence="110"/>
+    <SteadyState Duration="120" Power="0.55" Cadence="85"/>
+    <SteadyState Duration="180" Power="1.05" Cadence="100"/>
+    <SteadyState Duration="120" Power="0.55" Cadence="85"/>
+    <SteadyState Duration="60" Power="1.15" Cadence="110"/>
+    <SteadyState Duration="120" Power="0.55" Cadence="85"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1.2" OffPower="0.55" Repeat="2" OnCadence="110" OffCadence="85"/>
+    <Cooldown Duration="120" PowerLow="0.55" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

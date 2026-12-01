@@ -1,0 +1,18 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Jess Allen: Domestique</name>
+  <description>39min Zwift workout in Climbing, 43 stress points, mostly Lactate threshold, with VO2max efforts. Jessica Allen is a strong and loyal domestique, Allen…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.5" PowerHigh="0.6"/>
+    <Ramp Duration="300" PowerLow="0.65" PowerHigh="0.9"/>
+    <SteadyState Duration="60" Power="0.55"/>
+    <IntervalsT OnDuration="20" OffDuration="40" OnPower="1.1" OffPower="0.9" Repeat="5" OnCadence="95" OffCadence="95"/>
+    <SteadyState Duration="240" Power="0.55" Cadence="80"/>
+    <IntervalsT OnDuration="20" OffDuration="40" OnPower="1.1" OffPower="0.9" Repeat="5" OnCadence="95" OffCadence="95"/>
+    <SteadyState Duration="240" Power="0.55" Cadence="80"/>
+    <IntervalsT OnDuration="20" OffDuration="40" OnPower="1.1" OffPower="0.9" Repeat="5" OnCadence="95" OffCadence="95"/>
+    <Cooldown Duration="300" PowerLow="0.65" PowerHigh="0.5"/>
+  </workout>
+</workout_file>

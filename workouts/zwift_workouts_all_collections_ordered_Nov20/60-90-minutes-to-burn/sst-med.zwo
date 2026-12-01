@@ -1,0 +1,16 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>SST (Med)</name>
+  <description>1hr 25min Zwift workout in 60-90 minutes to burn, 104 stress points, mostly Tempo and Lactate threshold. Sweet Spot Training (or SST for short) will give…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.4" PowerHigh="0.85"/>
+    <IntervalsT OnDuration="300" OffDuration="300" OnPower="0.95" OffPower="0.86" Repeat="3"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="60" Power="1.1"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <IntervalsT OnDuration="300" OffDuration="300" OnPower="0.95" OffPower="0.86" Repeat="3"/>
+    <Cooldown Duration="600" PowerLow="0.75" PowerHigh="0.55"/>
+  </workout>
+</workout_file>

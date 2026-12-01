@@ -1,0 +1,16 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Aerobic Triple Rhythm</name>
+  <description>30min Zwift workout in 30-60 minutes to burn, 22 stress points, mostly Endurance. Three steady efforts with recovery breaks.</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="420" PowerLow="0.45" PowerHigh="0.7"/>
+    <SteadyState Duration="300" Power="0.72"/>
+    <SteadyState Duration="90" Power="0.5"/>
+    <SteadyState Duration="300" Power="0.72"/>
+    <SteadyState Duration="90" Power="0.5"/>
+    <SteadyState Duration="300" Power="0.72"/>
+    <Cooldown Duration="300" PowerLow="0.65" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

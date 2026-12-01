@@ -1,0 +1,29 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Race Simulation</name>
+  <description>59min Zwift workout in 30-60 minutes to burn, 73 stress points, mostly Lactate threshold and Tempo, with Anaerobic capacity efforts. MTB racing places…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.42" PowerHigh="0.7"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="180" Power="0.7"/>
+    <IntervalsT OnDuration="10" OffDuration="50" OnPower="1.75" OffPower="0.5" Repeat="4"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="240" Power="0.8"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="45" Power="1.25" Cadence="80"/>
+    <Cooldown Duration="255" PowerLow="1.06" PowerHigh="0.88" Cadence="90"/>
+    <SteadyState Duration="45" Power="1.25" Cadence="70"/>
+    <SteadyState Duration="300" Power="0.8"/>
+    <SteadyState Duration="60" Power="1.1"/>
+    <Ramp Duration="420" PowerLow="0.88" PowerHigh="1.06"/>
+    <SteadyState Duration="120" Power="0.65"/>
+    <Ramp Duration="180" PowerLow="0.8" PowerHigh="0.98"/>
+    <SteadyState Duration="30" Power="1.25" Cadence="60"/>
+    <SteadyState Duration="180" Power="0.95"/>
+    <Ramp Duration="180" PowerLow="0.95" PowerHigh="1.07"/>
+    <SteadyState Duration="60" Power="1.1" Cadence="70"/>
+    <SteadyState Duration="300" Power="0.5"/>
+  </workout>
+</workout_file>

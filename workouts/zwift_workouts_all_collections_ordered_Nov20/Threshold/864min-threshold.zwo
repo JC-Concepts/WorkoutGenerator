@@ -1,0 +1,41 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>8/6/4min Threshold</name>
+  <description>1hr Zwift workout in Threshold, 66 stress points, mostly Lactate threshold, with VO2max efforts. In gravel racing I find there is often much more time…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="420" PowerLow="0.45" PowerHigh="0.65"/>
+    <SteadyState Duration="60" Power="0.7"/>
+    <SteadyState Duration="60" Power="0.8"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="60" Power="0.7"/>
+    <SteadyState Duration="60" Power="0.8"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="60" Power="0.7"/>
+    <SteadyState Duration="60" Power="0.8"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="20" Power="0.8"/>
+    <SteadyState Duration="20" Power="0.9"/>
+    <SteadyState Duration="20" Power="1"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="20" Power="0.9"/>
+    <SteadyState Duration="20" Power="1"/>
+    <SteadyState Duration="20" Power="1.1"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="20" Power="1"/>
+    <SteadyState Duration="20" Power="1.1"/>
+    <SteadyState Duration="20" Power="1.2"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="240" Power="0.55"/>
+    <SteadyState Duration="480" Power="0.95"/>
+    <SteadyState Duration="240" Power="0.55"/>
+    <SteadyState Duration="360" Power="1"/>
+    <SteadyState Duration="240" Power="0.55"/>
+    <SteadyState Duration="240" Power="1.05"/>
+    <Cooldown Duration="300" PowerLow="0.55" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

@@ -1,0 +1,32 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Short Sweet Spot Tune Up</name>
+  <description>45min Zwift workout in 30-60 minutes to burn, 40 stress points, mostly Endurance and Lactate threshold. Just some super simple builds into the "sweet…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="540" PowerLow="0.45" PowerHigh="0.65"/>
+    <SteadyState Duration="10" Power="0.8"/>
+    <SteadyState Duration="10" Power="0.9"/>
+    <SteadyState Duration="10" Power="1"/>
+    <SteadyState Duration="60" Power="0.6"/>
+    <SteadyState Duration="10" Power="0.8"/>
+    <SteadyState Duration="10" Power="0.9"/>
+    <SteadyState Duration="10" Power="1"/>
+    <SteadyState Duration="60" Power="0.6"/>
+    <SteadyState Duration="10" Power="0.8"/>
+    <SteadyState Duration="10" Power="0.9"/>
+    <SteadyState Duration="10" Power="1"/>
+    <SteadyState Duration="60" Power="0.6"/>
+    <SteadyState Duration="240" Power="0.75"/>
+    <SteadyState Duration="120" Power="0.87"/>
+    <SteadyState Duration="120" Power="0.91"/>
+    <SteadyState Duration="120" Power="0.95"/>
+    <SteadyState Duration="180" Power="0.6"/>
+    <SteadyState Duration="120" Power="0.87"/>
+    <SteadyState Duration="120" Power="0.91"/>
+    <SteadyState Duration="120" Power="0.95"/>
+    <SteadyState Duration="180" Power="0.6"/>
+    <Cooldown Duration="570" PowerLow="0.55" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

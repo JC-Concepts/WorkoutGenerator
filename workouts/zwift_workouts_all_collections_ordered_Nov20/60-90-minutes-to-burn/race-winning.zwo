@@ -1,0 +1,31 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Race winning</name>
+  <description>1hr Zwift workout in 60-90 minutes to burn, 76 stress points, mostly VO2max and Endurance, with Anaerobic capacity efforts. Race winning intervals are…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.25" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.75" OffPower="0.5" Repeat="3" OnCadence="110" OffCadence="80"/>
+    <SteadyState Duration="30" Power="1.5"/>
+    <SteadyState Duration="180" Power="1.05"/>
+    <SteadyState Duration="10" Power="1.5"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <SteadyState Duration="30" Power="1.5"/>
+    <SteadyState Duration="180" Power="1.05"/>
+    <SteadyState Duration="10" Power="1.5"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <SteadyState Duration="30" Power="1.5"/>
+    <SteadyState Duration="180" Power="1.05"/>
+    <SteadyState Duration="10" Power="1.5"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <SteadyState Duration="30" Power="1.5"/>
+    <SteadyState Duration="180" Power="1.05"/>
+    <SteadyState Duration="10" Power="1.5"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <SteadyState Duration="30" Power="1.5"/>
+    <SteadyState Duration="180" Power="1.05"/>
+    <SteadyState Duration="10" Power="1.5"/>
+    <Cooldown Duration="600" PowerLow="0.75" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

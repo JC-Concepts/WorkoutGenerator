@@ -1,0 +1,21 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Brisk Burn</name>
+  <description>16min Zwift workout in 30 minutes to burn, 17 stress points, mostly Endurance and Tempo, with Lactate threshold efforts. Every journey starts with a…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="120" PowerLow="0.65" PowerHigh="0.8"/>
+    <IntervalsT OnDuration="40" OffDuration="20" OnPower="0.88" OffPower="0.72" Repeat="3"/>
+    <SteadyState Duration="60" Power="0.78" Cadence="80"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="0.92" OffPower="0.72" Repeat="3"/>
+    <SteadyState Duration="60" Power="0.78" Cadence="80"/>
+    <IntervalsT OnDuration="20" OffDuration="40" OnPower="0.96" OffPower="0.72" Repeat="3"/>
+    <SteadyState Duration="10" Power="1.25"/>
+    <SteadyState Duration="50" Power="0.72"/>
+    <SteadyState Duration="10" Power="1.25"/>
+    <SteadyState Duration="50" Power="0.72"/>
+    <SteadyState Duration="10" Power="1.25"/>
+    <Cooldown Duration="50" PowerLow="0.7" PowerHigh="0.65"/>
+  </workout>
+</workout_file>

@@ -1,0 +1,31 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Tempo with accelerations #1</name>
+  <description>52min Zwift workout in Sweet Spot, 63 stress points, mostly Tempo, with Anaerobic capacity efforts. Steady endurance work trains your body to utilize…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="60" Power="0.6" Cadence="85"/>
+    <SteadyState Duration="60" Power="0.65" Cadence="90"/>
+    <SteadyState Duration="60" Power="0.81" Cadence="95"/>
+    <SteadyState Duration="60" Power="1.09" Cadence="95"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="240" Power="0.9" Cadence="95"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="240" Power="0.84" Cadence="90"/>
+    <SteadyState Duration="15" Power="1.75" Cadence="110"/>
+    <SteadyState Duration="240" Power="0.84" Cadence="90"/>
+    <SteadyState Duration="20" Power="1.7" Cadence="110"/>
+    <SteadyState Duration="240" Power="0.84" Cadence="90"/>
+    <SteadyState Duration="30" Power="1.5" Cadence="105"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <SteadyState Duration="240" Power="0.84" Cadence="90"/>
+    <SteadyState Duration="15" Power="1.75" Cadence="110"/>
+    <SteadyState Duration="240" Power="0.84" Cadence="90"/>
+    <SteadyState Duration="20" Power="1.7" Cadence="110"/>
+    <SteadyState Duration="240" Power="0.84" Cadence="90"/>
+    <SteadyState Duration="30" Power="1.5" Cadence="105"/>
+    <SteadyState Duration="300" Power="0.5"/>
+  </workout>
+</workout_file>

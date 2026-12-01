@@ -1,0 +1,33 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Threshold #2</name>
+  <description>1hr 6min Zwift workout in Threshold, 85 stress points, mostly Lactate threshold, with VO2max efforts. One aspect of performance that can be improved the…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="180" Power="0.5"/>
+    <IntervalsT OnDuration="10" OffDuration="50" OnPower="1.75" OffPower="0.5" Repeat="2"/>
+    <SteadyState Duration="180" Power="0.7"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="180" Power="0.85"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <Ramp Duration="180" PowerLow="0.91" PowerHigh="1.05"/>
+    <SteadyState Duration="60" Power="1.05"/>
+    <Cooldown Duration="180" PowerLow="1.05" PowerHigh="0.91"/>
+    <SteadyState Duration="180" Power="0.91"/>
+    <Ramp Duration="180" PowerLow="0.91" PowerHigh="1.05"/>
+    <SteadyState Duration="60" Power="1.05"/>
+    <Cooldown Duration="180" PowerLow="1.05" PowerHigh="0.91"/>
+    <SteadyState Duration="180" Power="0.91"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <Ramp Duration="180" PowerLow="0.91" PowerHigh="1.05"/>
+    <SteadyState Duration="60" Power="1.05"/>
+    <Cooldown Duration="180" PowerLow="1.05" PowerHigh="0.91"/>
+    <SteadyState Duration="180" Power="0.91"/>
+    <Ramp Duration="180" PowerLow="0.91" PowerHigh="1.05"/>
+    <SteadyState Duration="60" Power="1.05"/>
+    <Cooldown Duration="180" PowerLow="1.05" PowerHigh="0.91"/>
+    <SteadyState Duration="180" Power="0.91"/>
+    <SteadyState Duration="300" Power="0.5"/>
+  </workout>
+</workout_file>

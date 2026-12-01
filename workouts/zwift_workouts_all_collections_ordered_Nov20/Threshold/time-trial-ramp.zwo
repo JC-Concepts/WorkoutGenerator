@@ -1,0 +1,21 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Time Trial Ramp</name>
+  <description>44min Zwift workout in Threshold, 54 stress points, mostly Lactate threshold, with VO2max efforts. This session is one that you feel like you have…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.4" PowerHigh="0.96" Cadence="85"/>
+    <SteadyState Duration="110" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="10" Power="1.25" Cadence="100"/>
+    <SteadyState Duration="180" Power="0.4" Cadence="85"/>
+    <SteadyState Duration="480" Power="0.95" Cadence="90"/>
+    <SteadyState Duration="120" Power="0.45" Cadence="85"/>
+    <SteadyState Duration="360" Power="1" Cadence="95"/>
+    <SteadyState Duration="120" Power="0.45" Cadence="85"/>
+    <SteadyState Duration="240" Power="1.05" Cadence="95"/>
+    <SteadyState Duration="120" Power="0.45" Cadence="85"/>
+    <SteadyState Duration="120" Power="1.1" Cadence="100"/>
+    <Cooldown Duration="180" PowerLow="0.45" PowerHigh="0.3" Cadence="85"/>
+  </workout>
+</workout_file>

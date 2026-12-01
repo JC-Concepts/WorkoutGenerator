@@ -1,0 +1,19 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Fit &amp; Fun</name>
+  <description>22min Zwift workout in 30 minutes to burn, 25 stress points, mostly Tempo and Endurance, with Lactate threshold efforts. Ready for your first Zwift…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="230" PowerLow="0.45" PowerHigh="0.85"/>
+    <SteadyState Duration="180" Power="0.85"/>
+    <SteadyState Duration="60" Power="1"/>
+    <SteadyState Duration="90" Power="0.75"/>
+    <SteadyState Duration="180" Power="0.85"/>
+    <SteadyState Duration="60" Power="1"/>
+    <SteadyState Duration="90" Power="0.75"/>
+    <SteadyState Duration="180" Power="0.85"/>
+    <SteadyState Duration="60" Power="1"/>
+    <Cooldown Duration="180" PowerLow="0.75" PowerHigh="0.4"/>
+  </workout>
+</workout_file>

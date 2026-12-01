@@ -1,0 +1,13 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Tractor Pulls</name>
+  <description>1hr Zwift workout in Climbing, 91 stress points, mostly Endurance, with Anaerobic capacity efforts. Tractor Pulls are big gear intervals that are…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.25" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.75" OffPower="0.5" Repeat="3" OnCadence="110" OffCadence="90"/>
+    <IntervalsT OnDuration="25" OffDuration="180" OnPower="2" OffPower="0.75" Repeat="10" OnCadence="50" OffCadence="90"/>
+    <Cooldown Duration="600" PowerLow="0.75" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

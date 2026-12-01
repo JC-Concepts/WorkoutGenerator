@@ -1,0 +1,21 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Chase the Chaise</name>
+  <description>1hr 1min Zwift workout in 60-90 minutes to burn, 64 stress points, mostly Lactate threshold and Tempo. The couch, or chaise, photo is a cultural…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.35" PowerHigh="0.55"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1" OffPower="0.55" Repeat="5"/>
+    <IntervalsT OnDuration="120" OffDuration="120" OnPower="0.9" OffPower="0.8" Repeat="2"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <IntervalsT OnDuration="120" OffDuration="120" OnPower="0.9" OffPower="0.8" Repeat="2"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <IntervalsT OnDuration="120" OffDuration="120" OnPower="0.9" OffPower="0.8" Repeat="2"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <IntervalsT OnDuration="120" OffDuration="120" OnPower="0.9" OffPower="0.8" Repeat="2"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <IntervalsT OnDuration="120" OffDuration="120" OnPower="0.9" OffPower="0.8" Repeat="2"/>
+    <Cooldown Duration="180" PowerLow="0.5" PowerHigh="0.3"/>
+  </workout>
+</workout_file>

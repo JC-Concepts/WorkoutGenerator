@@ -1,0 +1,27 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Pre-Race</name>
+  <description>56min Zwift workout in 30-60 minutes to burn, 50 stress points, mostly Endurance, with Lactate threshold efforts. This workout aims to activate the fast…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="420" PowerLow="0.5" PowerHigh="0.75"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.7" Repeat="3"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="180" Power="0.8"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="60" Power="1.1"/>
+    <SteadyState Duration="240" Power="0.6"/>
+    <SteadyState Duration="60" Power="0.8"/>
+    <SteadyState Duration="60" Power="0.85"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <SteadyState Duration="60" Power="0.95"/>
+    <SteadyState Duration="600" Power="0.6"/>
+    <IntervalsT OnDuration="120" OffDuration="10" OnPower="0.95" OffPower="1.2" Repeat="1"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <IntervalsT OnDuration="120" OffDuration="10" OnPower="0.95" OffPower="1.2" Repeat="1"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="600" Power="0.6"/>
+  </workout>
+</workout_file>

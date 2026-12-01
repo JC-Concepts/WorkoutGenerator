@@ -1,0 +1,30 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Norseman workout: Vasstulan</name>
+  <description>1hr Zwift workout in Climbing, 66 stress points, mostly Lactate threshold, with Anaerobic capacity efforts. So you think you have what it takes to take…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="480" PowerLow="0.55" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="20" OffDuration="40" OnPower="0.9" OffPower="0.55" Repeat="4"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="20" Power="1.4"/>
+    <SteadyState Duration="480" Power="0.9"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="20" Power="1.4"/>
+    <SteadyState Duration="360" Power="0.9"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="20" Power="1.4"/>
+    <SteadyState Duration="240" Power="0.9"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="20" Power="1.4"/>
+    <SteadyState Duration="120" Power="1"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="20" Power="1.4"/>
+    <SteadyState Duration="120" Power="1.05"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="20" Power="1.4"/>
+    <SteadyState Duration="60" Power="1.1"/>
+    <Cooldown Duration="600" PowerLow="0.6" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

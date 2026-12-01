@@ -1,0 +1,20 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Weekend Tune Up</name>
+  <description>28min Zwift workout in 30 minutes to burn, 30 stress points, mostly Endurance and Lactate threshold. This session is the ultimate pre race day session.</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="120" Power="0.6"/>
+    <SteadyState Duration="150" Power="0.7"/>
+    <SteadyState Duration="180" Power="0.8"/>
+    <SteadyState Duration="210" Power="0.9"/>
+    <SteadyState Duration="45" Power="1.2"/>
+    <SteadyState Duration="240" Power="0.45"/>
+    <SteadyState Duration="120" Power="0.6"/>
+    <SteadyState Duration="150" Power="0.75"/>
+    <SteadyState Duration="180" Power="0.85"/>
+    <SteadyState Duration="210" Power="0.95"/>
+    <Cooldown Duration="60" PowerLow="0.55" PowerHigh="0.35"/>
+  </workout>
+</workout_file>

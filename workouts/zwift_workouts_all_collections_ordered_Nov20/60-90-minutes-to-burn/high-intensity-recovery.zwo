@@ -1,0 +1,15 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>High Intensity Recovery</name>
+  <description>1hr 21min Zwift workout in 60-90 minutes to burn, 98 stress points, mostly Endurance, with VO2max efforts. This workout is similar to a very common FTP…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.3" PowerHigh="0.8"/>
+    <IntervalsT OnDuration="180" OffDuration="180" OnPower="1.06" OffPower="0.95" Repeat="3"/>
+    <SteadyState Duration="900" Power="0.6"/>
+    <IntervalsT OnDuration="180" OffDuration="180" OnPower="1.06" OffPower="0.95" Repeat="3"/>
+    <SteadyState Duration="900" Power="0.6"/>
+    <Cooldown Duration="300" PowerLow="0.75" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

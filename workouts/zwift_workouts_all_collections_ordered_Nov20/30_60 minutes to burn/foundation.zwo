@@ -1,0 +1,20 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Foundation</name>
+  <description>48min Zwift workout in 30-60 minutes to burn, 35 stress points, mostly Endurance. Foundation training: Relatively low intensity ride with goal of…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.4" PowerHigh="0.73" Cadence="85"/>
+    <SteadyState Duration="300" Power="0.73" Cadence="70"/>
+    <SteadyState Duration="120" Power="0.53" Cadence="85"/>
+    <SteadyState Duration="300" Power="0.73" Cadence="100"/>
+    <SteadyState Duration="120" Power="0.53" Cadence="85"/>
+    <SteadyState Duration="300" Power="0.73"/>
+    <SteadyState Duration="120" Power="0.53" Cadence="85"/>
+    <IntervalsT OnDuration="60" OffDuration="15" OnPower="0.73" OffPower="0.73" Repeat="4" OnCadence="70" OffCadence="100"/>
+    <SteadyState Duration="120" Power="0.53" Cadence="85"/>
+    <SteadyState Duration="300" Power="0.73" Cadence="100"/>
+    <Cooldown Duration="300" PowerLow="0.6" PowerHigh="0.4" Cadence="85"/>
+  </workout>
+</workout_file>

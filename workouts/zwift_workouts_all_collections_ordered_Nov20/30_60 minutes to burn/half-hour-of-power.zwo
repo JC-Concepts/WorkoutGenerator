@@ -1,0 +1,47 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Half Hour of Power</name>
+  <description>35min Zwift workout in 30-60 minutes to burn, 44 stress points, mostly VO2max and Anaerobic capacity. Welcome to Half Hour of Power!</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="30" Power="0.55"/>
+    <SteadyState Duration="60" Power="0.65"/>
+    <SteadyState Duration="30" Power="0.75"/>
+    <SteadyState Duration="30" Power="0.85"/>
+    <SteadyState Duration="30" Power="0.95"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="10" Power="1.51"/>
+    <SteadyState Duration="20" Power="0.5"/>
+    <SteadyState Duration="15" Power="1.51"/>
+    <SteadyState Duration="30" Power="0.5"/>
+    <SteadyState Duration="20" Power="1.51"/>
+    <SteadyState Duration="40" Power="0.5"/>
+    <SteadyState Duration="30" Power="1.45"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="40" Power="1.3"/>
+    <SteadyState Duration="80" Power="0.5"/>
+    <SteadyState Duration="45" Power="1.21"/>
+    <SteadyState Duration="90" Power="0.5"/>
+    <SteadyState Duration="60" Power="1.1"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="120" Power="1.07"/>
+    <SteadyState Duration="180" Power="0.48"/>
+    <SteadyState Duration="10" Power="1.51"/>
+    <SteadyState Duration="20" Power="0.5"/>
+    <SteadyState Duration="15" Power="1.51"/>
+    <SteadyState Duration="30" Power="0.5"/>
+    <SteadyState Duration="20" Power="1.51"/>
+    <SteadyState Duration="40" Power="0.5"/>
+    <SteadyState Duration="30" Power="1.45"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="40" Power="1.3"/>
+    <SteadyState Duration="80" Power="0.5"/>
+    <SteadyState Duration="45" Power="1.21"/>
+    <SteadyState Duration="90" Power="0.5"/>
+    <SteadyState Duration="60" Power="1.1"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="120" Power="1.07"/>
+    <SteadyState Duration="120" Power="0.5"/>
+  </workout>
+</workout_file>

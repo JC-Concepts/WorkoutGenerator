@@ -1,0 +1,18 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Big Gear SST</name>
+  <description>35min Zwift workout in Sweet Spot, 37 stress points, mostly Lactate threshold and Endurance, with VO2max efforts. Time to pound more pebbles!</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.4" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1.05" OffPower="0.65" Repeat="3" OnCadence="105" OffCadence="85"/>
+    <SteadyState Duration="120" Power="0.5" Cadence="85"/>
+    <Ramp Duration="300" PowerLow="0.88" PowerHigh="0.95" Cadence="75"/>
+    <SteadyState Duration="150" Power="0.65" Cadence="90"/>
+    <Ramp Duration="300" PowerLow="0.88" PowerHigh="0.95" Cadence="75"/>
+    <SteadyState Duration="150" Power="0.65" Cadence="90"/>
+    <Ramp Duration="300" PowerLow="0.88" PowerHigh="0.95" Cadence="75"/>
+    <Cooldown Duration="300" PowerLow="0.65" PowerHigh="0.4"/>
+  </workout>
+</workout_file>

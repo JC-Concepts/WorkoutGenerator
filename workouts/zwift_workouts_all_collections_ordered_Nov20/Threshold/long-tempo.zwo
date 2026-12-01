@@ -1,0 +1,12 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Long Tempo</name>
+  <description>50min Zwift workout in Threshold, 56 stress points, mostly Lactate threshold. Long tempo intervals here to get you used to sustained higher effort that…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="420" PowerLow="0.5" PowerHigh="0.9"/>
+    <IntervalsT OnDuration="180" OffDuration="60" OnPower="0.9" OffPower="0.55" Repeat="10"/>
+    <Cooldown Duration="180" PowerLow="0.45" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

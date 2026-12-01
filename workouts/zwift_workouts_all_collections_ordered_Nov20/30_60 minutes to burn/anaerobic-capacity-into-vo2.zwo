@@ -1,0 +1,30 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Anaerobic Capacity Into VO2</name>
+  <description>52min Zwift workout in 30-60 minutes to burn, 81 stress points, mostly Endurance and Anaerobic capacity. Big session today!</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="60" Power="0.65"/>
+    <SteadyState Duration="60" Power="0.75"/>
+    <SteadyState Duration="60" Power="0.85"/>
+    <SteadyState Duration="60" Power="1.09"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="240" Power="0.9"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <Ramp Duration="120" PowerLow="1.21" PowerHigh="1.4"/>
+    <SteadyState Duration="120" Power="0.65"/>
+    <Ramp Duration="120" PowerLow="1.21" PowerHigh="1.4"/>
+    <SteadyState Duration="120" Power="0.65"/>
+    <Ramp Duration="120" PowerLow="1.21" PowerHigh="1.4"/>
+    <SteadyState Duration="120" Power="0.65"/>
+    <Ramp Duration="120" PowerLow="1.21" PowerHigh="1.4"/>
+    <SteadyState Duration="120" Power="0.65"/>
+    <Ramp Duration="120" PowerLow="1.21" PowerHigh="1.4"/>
+    <SteadyState Duration="120" Power="0.65"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <Ramp Duration="360" PowerLow="1.08" PowerHigh="1.2"/>
+    <SteadyState Duration="300" Power="0.5"/>
+  </workout>
+</workout_file>

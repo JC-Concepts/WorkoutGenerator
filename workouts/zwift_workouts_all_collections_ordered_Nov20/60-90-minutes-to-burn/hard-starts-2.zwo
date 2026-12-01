@@ -1,0 +1,26 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Hard Starts #2</name>
+  <description>1hr 3min Zwift workout in 60-90 minutes to burn, 78 stress points, mostly Endurance and Tempo, with Anaerobic capacity efforts. Another threshold focused…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.45" PowerHigh="0.7"/>
+    <IntervalsT OnDuration="10" OffDuration="50" OnPower="1.75" OffPower="0.5" Repeat="2"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="180" Power="0.8"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="60" Power="1.09"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="180" Power="1"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <IntervalsT OnDuration="45" OffDuration="120" OnPower="1.4" OffPower="0.6" Repeat="4"/>
+    <SteadyState Duration="600" Power="0.85"/>
+    <IntervalsT OnDuration="180" OffDuration="60" OnPower="0.95" OffPower="1.1" Repeat="1"/>
+    <SteadyState Duration="120" Power="0.6"/>
+    <IntervalsT OnDuration="180" OffDuration="60" OnPower="0.95" OffPower="1.1" Repeat="1"/>
+    <SteadyState Duration="120" Power="0.6"/>
+    <IntervalsT OnDuration="180" OffDuration="60" OnPower="0.95" OffPower="1.1" Repeat="1"/>
+    <SteadyState Duration="300" Power="0.5"/>
+  </workout>
+</workout_file>

@@ -1,0 +1,25 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Texaco Hill Tempo</name>
+  <description>56min Zwift workout in Sweet Spot, 50 stress points, mostly Tempo, with Lactate threshold efforts. Texaco Hill is an infamous feature in UNBOUND and is a…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="180" Power="0.5"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.75" OffPower="0.5" Repeat="2"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.5" Repeat="2"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="180" Power="0.8"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <Ramp Duration="360" PowerLow="0.75" PowerHigh="0.88" Cadence="80"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <Ramp Duration="360" PowerLow="0.75" PowerHigh="0.88" Cadence="90"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <Ramp Duration="360" PowerLow="0.75" PowerHigh="0.88" Cadence="80"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <Ramp Duration="360" PowerLow="0.75" PowerHigh="0.88" Cadence="90"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="180" Power="0.8"/>
+    <Cooldown Duration="180" PowerLow="0.5" PowerHigh="0.3"/>
+  </workout>
+</workout_file>

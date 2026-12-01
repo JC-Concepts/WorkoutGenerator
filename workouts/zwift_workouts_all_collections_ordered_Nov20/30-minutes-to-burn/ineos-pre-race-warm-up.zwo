@@ -1,0 +1,20 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>INEOS Pre-Race Warm-up</name>
+  <description>20min Zwift workout in 30 minutes to burn, 17 stress points, mostly Endurance, with Lactate threshold efforts. Let's get in some intensity today!</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.35" PowerHigh="0.55" Cadence="90"/>
+    <SteadyState Duration="120" Power="0.6" Cadence="85"/>
+    <SteadyState Duration="120" Power="0.7" Cadence="95"/>
+    <SteadyState Duration="120" Power="0.85" Cadence="100"/>
+    <SteadyState Duration="90" Power="1" Cadence="105"/>
+    <SteadyState Duration="30" Power="1.1" Cadence="110"/>
+    <SteadyState Duration="120" Power="0.55" Cadence="90"/>
+    <IntervalsT OnDuration="6" OffDuration="60" OnPower="1.5" OffPower="0.55" Repeat="1"/>
+    <IntervalsT OnDuration="6" OffDuration="60" OnPower="1.75" OffPower="0.55" Repeat="1"/>
+    <IntervalsT OnDuration="6" OffDuration="60" OnPower="2" OffPower="0.55" Repeat="1"/>
+    <Cooldown Duration="102" PowerLow="0.55" PowerHigh="0.35" Cadence="90"/>
+  </workout>
+</workout_file>

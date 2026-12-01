@@ -1,0 +1,42 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Wild Iris</name>
+  <description>23min Zwift workout in 30 minutes to burn, 30 stress points, mostly Lactate threshold and Endurance, with VO2max efforts. Short and sweet workout that…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="180" PowerLow="0.7" PowerHigh="0.88"/>
+    <IntervalsT OnDuration="20" OffDuration="40" OnPower="1" OffPower="0.7" Repeat="2"/>
+    <SteadyState Duration="60" Power="0.65"/>
+    <SteadyState Duration="45" Power="0.9"/>
+    <SteadyState Duration="30" Power="1"/>
+    <SteadyState Duration="15" Power="1.15"/>
+    <SteadyState Duration="30" Power="0.7"/>
+    <SteadyState Duration="15" Power="1.15"/>
+    <SteadyState Duration="30" Power="1"/>
+    <SteadyState Duration="45" Power="0.9"/>
+    <SteadyState Duration="30" Power="0.7"/>
+    <SteadyState Duration="15" Power="1.15"/>
+    <SteadyState Duration="30" Power="1"/>
+    <SteadyState Duration="45" Power="0.9"/>
+    <SteadyState Duration="45" Power="0.9"/>
+    <SteadyState Duration="30" Power="1"/>
+    <SteadyState Duration="15" Power="1.15"/>
+    <SteadyState Duration="60" Power="0.65"/>
+    <SteadyState Duration="45" Power="0.9"/>
+    <SteadyState Duration="30" Power="1"/>
+    <SteadyState Duration="15" Power="1.15"/>
+    <SteadyState Duration="30" Power="0.7"/>
+    <SteadyState Duration="15" Power="1.15"/>
+    <SteadyState Duration="30" Power="1"/>
+    <SteadyState Duration="45" Power="0.9"/>
+    <SteadyState Duration="30" Power="0.7"/>
+    <SteadyState Duration="15" Power="1.15"/>
+    <SteadyState Duration="30" Power="1"/>
+    <SteadyState Duration="45" Power="0.9"/>
+    <SteadyState Duration="45" Power="0.9"/>
+    <SteadyState Duration="30" Power="1"/>
+    <SteadyState Duration="15" Power="1.15"/>
+    <Cooldown Duration="120" PowerLow="0.78" PowerHigh="0.7"/>
+  </workout>
+</workout_file>

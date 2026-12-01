@@ -1,0 +1,37 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Lightning Burst Blitz</name>
+  <description>41min Zwift workout in 30-60 minutes to burn, 34 stress points, mostly Endurance and Anaerobic capacity. Short, sharp, and spicy.</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="480" PowerLow="0.45" PowerHigh="0.7"/>
+    <SteadyState Duration="120" Power="0.85"/>
+    <SteadyState Duration="120" Power="0.45"/>
+    <SteadyState Duration="15" Power="1.7"/>
+    <SteadyState Duration="90" Power="0.45"/>
+    <SteadyState Duration="15" Power="1.7"/>
+    <SteadyState Duration="90" Power="0.45"/>
+    <SteadyState Duration="15" Power="1.7"/>
+    <SteadyState Duration="90" Power="0.45"/>
+    <SteadyState Duration="15" Power="1.7"/>
+    <SteadyState Duration="90" Power="0.45"/>
+    <SteadyState Duration="15" Power="1.7"/>
+    <SteadyState Duration="90" Power="0.45"/>
+    <SteadyState Duration="15" Power="1.7"/>
+    <SteadyState Duration="90" Power="0.45"/>
+    <SteadyState Duration="15" Power="1.7"/>
+    <SteadyState Duration="90" Power="0.45"/>
+    <SteadyState Duration="15" Power="1.7"/>
+    <SteadyState Duration="90" Power="0.45"/>
+    <SteadyState Duration="15" Power="1.7"/>
+    <SteadyState Duration="90" Power="0.45"/>
+    <SteadyState Duration="15" Power="1.7"/>
+    <SteadyState Duration="90" Power="0.45"/>
+    <SteadyState Duration="15" Power="1.7"/>
+    <SteadyState Duration="90" Power="0.45"/>
+    <SteadyState Duration="15" Power="1.7"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <Cooldown Duration="360" PowerLow="0.65" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

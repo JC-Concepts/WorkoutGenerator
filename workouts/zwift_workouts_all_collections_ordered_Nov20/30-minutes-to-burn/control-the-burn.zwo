@@ -1,0 +1,25 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Control The Burn</name>
+  <description>15min Zwift workout in 30 minutes to burn, 17 stress points, mostly Endurance and Tempo, with VO2max efforts. Control The Burn starts easy and builds…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="180" PowerLow="0.65" PowerHigh="0.8"/>
+    <SteadyState Duration="20" Power="0.6"/>
+    <SteadyState Duration="120" Power="0.8"/>
+    <SteadyState Duration="20" Power="0.6"/>
+    <Ramp Duration="120" PowerLow="0.82" PowerHigh="0.88"/>
+    <SteadyState Duration="20" Power="0.6"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <SteadyState Duration="20" Power="0.6"/>
+    <Ramp Duration="90" PowerLow="0.92" PowerHigh="0.98"/>
+    <SteadyState Duration="20" Power="0.6"/>
+    <SteadyState Duration="30" Power="1.02"/>
+    <SteadyState Duration="20" Power="0.6"/>
+    <Ramp Duration="60" PowerLow="1.04" PowerHigh="1.08"/>
+    <SteadyState Duration="20" Power="0.6"/>
+    <SteadyState Duration="15" Power="1.1"/>
+    <Cooldown Duration="105" PowerLow="0.7" PowerHigh="0.65"/>
+  </workout>
+</workout_file>

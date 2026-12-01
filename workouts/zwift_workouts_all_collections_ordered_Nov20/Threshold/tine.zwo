@@ -1,0 +1,30 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Tine</name>
+  <description>1hr Zwift workout in Threshold, 56 stress points, mostly Tempo and Lactate threshold, with VO2max efforts. Intervals that gradually come to a "sharp…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.4" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="0.95" OffPower="0.5" Repeat="1" OnCadence="95" OffCadence="85"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1.05" OffPower="0.5" Repeat="1" OnCadence="105" OffCadence="85"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1.15" OffPower="0.5" Repeat="1" OnCadence="115" OffCadence="85"/>
+    <SteadyState Duration="120" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="90"/>
+    <Ramp Duration="90" PowerLow="0.9" PowerHigh="1" Cadence="90"/>
+    <Cooldown Duration="90" PowerLow="1" PowerHigh="0.9" Cadence="90"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="90"/>
+    <SteadyState Duration="240" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="80"/>
+    <Ramp Duration="90" PowerLow="0.9" PowerHigh="1" Cadence="80"/>
+    <Cooldown Duration="90" PowerLow="1" PowerHigh="0.9" Cadence="80"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="90"/>
+    <SteadyState Duration="240" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="70"/>
+    <Ramp Duration="90" PowerLow="0.9" PowerHigh="1" Cadence="70"/>
+    <Cooldown Duration="90" PowerLow="1" PowerHigh="0.9" Cadence="70"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="90"/>
+    <SteadyState Duration="240" Power="0.5" Cadence="85"/>
+    <Cooldown Duration="360" PowerLow="0.5" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

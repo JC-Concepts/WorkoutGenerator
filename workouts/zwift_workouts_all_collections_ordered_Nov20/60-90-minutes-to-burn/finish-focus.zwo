@@ -1,0 +1,23 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Finish Focus</name>
+  <description>1hr 10min Zwift workout in 60-90 minutes to burn, 99 stress points, mostly Endurance and VO2max, with Anaerobic capacity efforts. Finishing fast is the…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.25" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.75" OffPower="0.5" Repeat="3" OnCadence="110" OffCadence="80"/>
+    <Cooldown Duration="300" PowerLow="1.2" PowerHigh="1" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.65"/>
+    <Cooldown Duration="300" PowerLow="1.2" PowerHigh="1" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.65"/>
+    <Cooldown Duration="300" PowerLow="1.2" PowerHigh="1" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.65"/>
+    <Cooldown Duration="300" PowerLow="1.2" PowerHigh="1" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.65"/>
+    <Cooldown Duration="300" PowerLow="1.2" PowerHigh="1" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.65"/>
+    <Cooldown Duration="300" PowerLow="1.2" PowerHigh="1" Cadence="85"/>
+    <Cooldown Duration="540" PowerLow="0.75" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

@@ -1,0 +1,17 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Free Ride Sandwich</name>
+  <description>53min Zwift workout in Sweet Spot, 53 stress points, mostly Tempo. In today's workout, you will complete 3 x 10 minute blocks of effort.</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="480" PowerLow="0.35" PowerHigh="0.95"/>
+    <SteadyState Duration="120" Power="0.45"/>
+    <SteadyState Duration="600" Power="0.88"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <FreeRide Duration="600" PowerLow="0.5" PowerHigh="0.5"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <SteadyState Duration="600" Power="0.88"/>
+    <Cooldown Duration="300" PowerLow="0.6" PowerHigh="0.35"/>
+  </workout>
+</workout_file>

@@ -1,0 +1,17 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Ella Harris - Climbing Power</name>
+  <description>52min Zwift workout in Climbing, 68 stress points, mostly Lactate threshold, with VO2max efforts. We have a climbing-focused workout planned for today.</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="420" PowerLow="0.6" PowerHigh="0.9"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <IntervalsT OnDuration="240" OffDuration="60" OnPower="0.95" OffPower="1.1" Repeat="2" OnCadence="90" OffCadence="60"/>
+    <SteadyState Duration="240" Power="0.55"/>
+    <IntervalsT OnDuration="240" OffDuration="60" OnPower="0.95" OffPower="1.1" Repeat="2" OnCadence="90" OffCadence="60"/>
+    <SteadyState Duration="240" Power="0.55"/>
+    <IntervalsT OnDuration="240" OffDuration="60" OnPower="0.95" OffPower="1.1" Repeat="2" OnCadence="90" OffCadence="60"/>
+    <Cooldown Duration="300" PowerLow="0.6" PowerHigh="0.4"/>
+  </workout>
+</workout_file>

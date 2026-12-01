@@ -1,0 +1,24 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Under Over</name>
+  <description>27min Zwift workout in 30 minutes to burn, 37 stress points, mostly Lactate threshold. This session is about maximising your sustainable power output.</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="180" PowerLow="0.35" PowerHigh="0.55"/>
+    <SteadyState Duration="120" Power="0.96"/>
+    <SteadyState Duration="60" Power="1.04"/>
+    <SteadyState Duration="120" Power="0.96"/>
+    <SteadyState Duration="60" Power="1.04"/>
+    <SteadyState Duration="120" Power="0.96"/>
+    <SteadyState Duration="60" Power="1.04"/>
+    <SteadyState Duration="180" Power="0.55"/>
+    <SteadyState Duration="120" Power="0.96"/>
+    <SteadyState Duration="60" Power="1.04"/>
+    <SteadyState Duration="120" Power="0.96"/>
+    <SteadyState Duration="60" Power="1.04"/>
+    <SteadyState Duration="120" Power="0.96"/>
+    <SteadyState Duration="60" Power="1.04"/>
+    <Cooldown Duration="180" PowerLow="0.55" PowerHigh="0.35"/>
+  </workout>
+</workout_file>

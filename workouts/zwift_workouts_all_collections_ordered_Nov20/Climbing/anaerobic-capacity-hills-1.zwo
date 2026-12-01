@@ -1,0 +1,34 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Anaerobic Capacity Hills #1</name>
+  <description>1hr Zwift workout in Climbing, 59 stress points, mostly Endurance, with Anaerobic capacity efforts. Increasing your anaerobic capacity will help you…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="180" PowerLow="0.45" PowerHigh="0.6"/>
+    <SteadyState Duration="60" Power="0.6"/>
+    <SteadyState Duration="60" Power="0.65"/>
+    <SteadyState Duration="60" Power="0.81"/>
+    <SteadyState Duration="60" Power="1.09"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="240" Power="0.9"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="300" Power="0.6"/>
+    <Ramp Duration="180" PowerLow="0.6" PowerHigh="0.75" Cadence="75"/>
+    <SteadyState Duration="30" Power="1.25" Cadence="75"/>
+    <Cooldown Duration="180" PowerLow="0.75" PowerHigh="0.6"/>
+    <SteadyState Duration="120" Power="0.6"/>
+    <Ramp Duration="180" PowerLow="0.6" PowerHigh="0.75" Cadence="80"/>
+    <SteadyState Duration="60" Power="1.25" Cadence="80"/>
+    <Cooldown Duration="180" PowerLow="0.75" PowerHigh="0.6"/>
+    <SteadyState Duration="120" Power="0.6"/>
+    <Ramp Duration="180" PowerLow="0.6" PowerHigh="0.75" Cadence="85"/>
+    <SteadyState Duration="120" Power="1.25" Cadence="85"/>
+    <Cooldown Duration="180" PowerLow="0.75" PowerHigh="0.6"/>
+    <SteadyState Duration="120" Power="0.6"/>
+    <Ramp Duration="180" PowerLow="0.6" PowerHigh="0.75" Cadence="75"/>
+    <SteadyState Duration="30" Power="1.25" Cadence="75"/>
+    <Cooldown Duration="180" PowerLow="0.75" PowerHigh="0.6"/>
+    <Cooldown Duration="300" PowerLow="0.7" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

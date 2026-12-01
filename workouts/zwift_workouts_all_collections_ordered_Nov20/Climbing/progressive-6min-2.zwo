@@ -1,0 +1,23 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Progressive 6min #2</name>
+  <description>58min Zwift workout in Climbing, 58 stress points, mostly Lactate threshold and Tempo. Strength endurance work, building up over 6min.</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="180" Power="0.5"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="0.65" OffPower="0.8" Repeat="5"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="120" Power="0.92" Cadence="60"/>
+    <SteadyState Duration="120" Power="0.92" Cadence="65"/>
+    <SteadyState Duration="120" Power="0.92" Cadence="70"/>
+    <SteadyState Duration="300" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="120" Power="0.92" Cadence="60"/>
+    <SteadyState Duration="120" Power="0.92" Cadence="65"/>
+    <SteadyState Duration="120" Power="0.92" Cadence="70"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <FreeRide Duration="600" PowerLow="0.5" PowerHigh="0.5"/>
+    <SteadyState Duration="300" Power="0.95"/>
+    <Cooldown Duration="600" PowerLow="0.75" PowerHigh="0.5"/>
+  </workout>
+</workout_file>

@@ -1,0 +1,28 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Building Climbs</name>
+  <description>1hr 30min Zwift workout in Climbing, 68 stress points, mostly Tempo and Endurance. Today we've got a nice base effort ride that will mimic real world…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="840" PowerLow="0.45" PowerHigh="0.65"/>
+    <IntervalsT OnDuration="60" OffDuration="120" OnPower="0.85" OffPower="0.5" Repeat="5"/>
+    <SteadyState Duration="240" Power="0.75"/>
+    <SteadyState Duration="180" Power="0.8"/>
+    <SteadyState Duration="60" Power="0.85"/>
+    <SteadyState Duration="300" Power="0.55"/>
+    <SteadyState Duration="240" Power="0.75"/>
+    <SteadyState Duration="180" Power="0.8"/>
+    <SteadyState Duration="60" Power="0.85"/>
+    <SteadyState Duration="300" Power="0.55"/>
+    <SteadyState Duration="240" Power="0.75"/>
+    <SteadyState Duration="180" Power="0.8"/>
+    <SteadyState Duration="60" Power="0.85"/>
+    <SteadyState Duration="300" Power="0.55"/>
+    <SteadyState Duration="240" Power="0.75"/>
+    <SteadyState Duration="180" Power="0.8"/>
+    <SteadyState Duration="60" Power="0.85"/>
+    <SteadyState Duration="300" Power="0.55"/>
+    <Cooldown Duration="540" PowerLow="0.55" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

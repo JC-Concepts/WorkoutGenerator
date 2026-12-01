@@ -1,0 +1,23 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Geraint Thomas: GC Rider</name>
+  <description>1hr Zwift workout in 60-90 minutes to burn, 70 stress points, mostly Endurance, with VO2max efforts. Proud Welshman Geraint Thomas is one of the most…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.6" PowerHigh="0.7"/>
+    <SteadyState Duration="120" Power="0.75"/>
+    <SteadyState Duration="300" Power="0.86"/>
+    <SteadyState Duration="120" Power="0.75"/>
+    <SteadyState Duration="240" Power="1"/>
+    <SteadyState Duration="120" Power="0.75"/>
+    <SteadyState Duration="180" Power="1.05"/>
+    <SteadyState Duration="120" Power="0.75"/>
+    <SteadyState Duration="60" Power="1.25"/>
+    <SteadyState Duration="600" Power="0.65"/>
+    <IntervalsT OnDuration="60" OffDuration="30" OnPower="1.1" OffPower="0.6" Repeat="3"/>
+    <SteadyState Duration="300" Power="0.76"/>
+    <IntervalsT OnDuration="60" OffDuration="30" OnPower="1.1" OffPower="0.6" Repeat="3"/>
+    <Cooldown Duration="300" PowerLow="0.75" PowerHigh="0.65"/>
+  </workout>
+</workout_file>

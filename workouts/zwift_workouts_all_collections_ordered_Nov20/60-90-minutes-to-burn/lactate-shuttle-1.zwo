@@ -1,0 +1,25 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Lactate Shuttle #1</name>
+  <description>1hr 1min Zwift workout in 60-90 minutes to burn, 76 stress points, mostly Lactate threshold and Endurance, with VO2max efforts. Sustaining high levels of…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="60" Power="0.6"/>
+    <SteadyState Duration="60" Power="0.65"/>
+    <SteadyState Duration="60" Power="0.81"/>
+    <SteadyState Duration="60" Power="1.06"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="240" Power="0.85"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="180" Power="1.1"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <IntervalsT OnDuration="90" OffDuration="45" OnPower="1.03" OffPower="0.65" Repeat="6"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <SteadyState Duration="180" Power="1.1"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <IntervalsT OnDuration="90" OffDuration="45" OnPower="1.03" OffPower="0.65" Repeat="6"/>
+    <SteadyState Duration="300" Power="0.5"/>
+  </workout>
+</workout_file>

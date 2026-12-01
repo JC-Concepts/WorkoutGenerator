@@ -1,0 +1,15 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Fun is Staying Cool</name>
+  <description>41min Zwift workout in Threshold, 58 stress points. Anna van der Breggen is arguably one of the most versatile riders of her generation.</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="500" PowerLow="0.5" PowerHigh="0.75"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="1.18" OffPower="0.95" Repeat="5"/>
+    <SteadyState Duration="420" Power="0.51"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1.25" OffPower="0.88" Repeat="10"/>
+    <Cooldown Duration="300" PowerLow="0.63" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

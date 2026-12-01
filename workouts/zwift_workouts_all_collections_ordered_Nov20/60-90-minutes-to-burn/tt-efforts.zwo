@@ -1,0 +1,21 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>TT efforts</name>
+  <description>1hr 16min Zwift workout in 60-90 minutes to burn, 93 stress points, mostly VO2max. Time trial simulations are key to improve your time trial, along with…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.25" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.75" OffPower="0.5" Repeat="3"/>
+    <SteadyState Duration="360" Power="1.05"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <SteadyState Duration="360" Power="1.05"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <SteadyState Duration="360" Power="1.05"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <SteadyState Duration="360" Power="1.05"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <SteadyState Duration="360" Power="1.05"/>
+    <Cooldown Duration="600" PowerLow="0.75" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

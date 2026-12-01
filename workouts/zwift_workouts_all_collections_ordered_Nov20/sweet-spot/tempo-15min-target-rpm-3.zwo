@@ -1,0 +1,29 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Tempo 15min / Target RPM #3</name>
+  <description>1hr 9min Zwift workout in Sweet Spot, 71 stress points, mostly Tempo, with Lactate threshold efforts. Tempo riding is a great way to improve your aerobic…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="180" PowerLow="0.45" PowerHigh="0.6"/>
+    <SteadyState Duration="60" Power="0.6"/>
+    <SteadyState Duration="60" Power="0.65"/>
+    <SteadyState Duration="60" Power="0.81"/>
+    <SteadyState Duration="60" Power="1.09"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="180" Power="0.9"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89" Cadence="75"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89" Cadence="80"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89" Cadence="85"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89" Cadence="75"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89" Cadence="80"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89" Cadence="85"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89" Cadence="75"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89" Cadence="80"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89" Cadence="85"/>
+    <Cooldown Duration="300" PowerLow="0.75" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

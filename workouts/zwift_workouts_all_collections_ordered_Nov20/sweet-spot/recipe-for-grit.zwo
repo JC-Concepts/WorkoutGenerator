@@ -1,0 +1,25 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Recipe for Grit</name>
+  <description>54min Zwift workout in Sweet Spot, 54 stress points, mostly Tempo, with Lactate threshold efforts. Having grit, or being able to persevere from a…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="180" PowerLow="0.45" PowerHigh="0.6"/>
+    <SteadyState Duration="60" Power="0.6"/>
+    <SteadyState Duration="60" Power="0.65"/>
+    <SteadyState Duration="60" Power="0.81"/>
+    <SteadyState Duration="60" Power="1.09"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="240" Power="0.9"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89" Cadence="75"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89" Cadence="80"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89" Cadence="85"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89" Cadence="75"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89" Cadence="80"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89" Cadence="85"/>
+    <Cooldown Duration="180" PowerLow="0.5" PowerHigh="0.3"/>
+  </workout>
+</workout_file>

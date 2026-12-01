@@ -1,0 +1,21 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Carlos Verona: Climber</name>
+  <description>45min Zwift workout in Climbing, 54 stress points, mostly VO2max. Carlos Verona has a a stage win in the 2022 Critérium du Dauphiné, and you don't earn…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="540" PowerLow="0.4" PowerHigh="0.8"/>
+    <SteadyState Duration="60" Power="0.4"/>
+    <IntervalsT OnDuration="120" OffDuration="90" OnPower="1.15" OffPower="0.5" Repeat="1"/>
+    <IntervalsT OnDuration="90" OffDuration="60" OnPower="1.15" OffPower="0.5" Repeat="1"/>
+    <IntervalsT OnDuration="60" OffDuration="40" OnPower="1.15" OffPower="0.5" Repeat="1"/>
+    <IntervalsT OnDuration="40" OffDuration="30" OnPower="1.15" OffPower="0.5" Repeat="4"/>
+    <SteadyState Duration="300" Power="0.45"/>
+    <IntervalsT OnDuration="120" OffDuration="90" OnPower="1.15" OffPower="0.5" Repeat="1"/>
+    <IntervalsT OnDuration="90" OffDuration="60" OnPower="1.15" OffPower="0.5" Repeat="1"/>
+    <IntervalsT OnDuration="60" OffDuration="40" OnPower="1.15" OffPower="0.5" Repeat="1"/>
+    <IntervalsT OnDuration="40" OffDuration="30" OnPower="1.15" OffPower="0.5" Repeat="4"/>
+    <Cooldown Duration="300" PowerLow="0.55" PowerHigh="0.35"/>
+  </workout>
+</workout_file>

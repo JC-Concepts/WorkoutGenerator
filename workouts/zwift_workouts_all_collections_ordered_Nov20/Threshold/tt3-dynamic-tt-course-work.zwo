@@ -1,0 +1,24 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>TT#3 Dynamic TT Course Work</name>
+  <description>1hr 2min Zwift workout in Threshold, 82 stress points, mostly Lactate threshold, with Anaerobic capacity efforts. This workout targets the specific…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.45" PowerHigh="0.65"/>
+    <SteadyState Duration="180" Power="0.68"/>
+    <SteadyState Duration="120" Power="0.85"/>
+    <SteadyState Duration="60" Power="0.98"/>
+    <SteadyState Duration="30" Power="1.13"/>
+    <SteadyState Duration="300" Power="0.53"/>
+    <IntervalsT OnDuration="10" OffDuration="50" OnPower="1.63" OffPower="0.99" Repeat="6"/>
+    <SteadyState Duration="240" Power="0.28"/>
+    <IntervalsT OnDuration="10" OffDuration="50" OnPower="1.63" OffPower="0.99" Repeat="6"/>
+    <SteadyState Duration="240" Power="0.28"/>
+    <IntervalsT OnDuration="10" OffDuration="50" OnPower="1.63" OffPower="0.99" Repeat="6"/>
+    <SteadyState Duration="240" Power="0.28"/>
+    <IntervalsT OnDuration="10" OffDuration="50" OnPower="1.63" OffPower="0.99" Repeat="6"/>
+    <SteadyState Duration="240" Power="0.28"/>
+    <Cooldown Duration="300" PowerLow="0.75" PowerHigh="0.55"/>
+  </workout>
+</workout_file>

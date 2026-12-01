@@ -1,0 +1,24 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Time Trial</name>
+  <description>1hr 13min Zwift workout in 60-90 minutes to burn, 85 stress points, mostly Endurance and Lactate threshold, with VO2max efforts. One of the tricks of the…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.25" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.75" OffPower="0.5" Repeat="3" OnCadence="110" OffCadence="80"/>
+    <SteadyState Duration="300" Power="0.85"/>
+    <Cooldown Duration="240" PowerLow="1" PowerHigh="0.98" Cadence="90"/>
+    <SteadyState Duration="180" Power="0.65"/>
+    <Cooldown Duration="240" PowerLow="1" PowerHigh="0.98" Cadence="90"/>
+    <SteadyState Duration="180" Power="0.65"/>
+    <Cooldown Duration="240" PowerLow="1.05" PowerHigh="1" Cadence="83"/>
+    <SteadyState Duration="240" Power="0.65"/>
+    <Cooldown Duration="240" PowerLow="1.07" PowerHigh="1" Cadence="93"/>
+    <SteadyState Duration="240" Power="0.65"/>
+    <Cooldown Duration="240" PowerLow="1.1" PowerHigh="0.97" Cadence="93"/>
+    <SteadyState Duration="240" Power="0.65"/>
+    <Cooldown Duration="240" PowerLow="1.13" PowerHigh="0.95" Cadence="88"/>
+    <Cooldown Duration="600" PowerLow="0.75" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

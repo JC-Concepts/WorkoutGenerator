@@ -1,0 +1,10 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>60min Riders Choice</name>
+  <description>1hr Zwift workout in 60-90 minutes to burn, 42 stress points, mostly Endurance. Do what you want without the fear of hills and descents as this workout…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <FreeRide Duration="3600" PowerLow="0.65" PowerHigh="0.65"/>
+  </workout>
+</workout_file>

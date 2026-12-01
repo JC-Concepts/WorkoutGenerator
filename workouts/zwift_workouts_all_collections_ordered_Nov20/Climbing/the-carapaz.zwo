@@ -1,0 +1,38 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>The Carapaz</name>
+  <description>52min Zwift workout in Climbing, 59 stress points, mostly Tempo, with Anaerobic capacity efforts. Richard Carapaz, current Olympic Road Race Champion and…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="480" PowerLow="0.5" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1.15" OffPower="0.55" Repeat="2"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <SteadyState Duration="180" Power="0.85"/>
+    <SteadyState Duration="30" Power="1.05"/>
+    <SteadyState Duration="15" Power="1.2"/>
+    <SteadyState Duration="180" Power="0.85"/>
+    <SteadyState Duration="30" Power="1.05"/>
+    <SteadyState Duration="15" Power="1.2"/>
+    <SteadyState Duration="180" Power="0.85"/>
+    <SteadyState Duration="30" Power="1.05"/>
+    <SteadyState Duration="15" Power="1.2"/>
+    <SteadyState Duration="180" Power="0.85"/>
+    <SteadyState Duration="30" Power="1.05"/>
+    <SteadyState Duration="15" Power="1.2"/>
+    <SteadyState Duration="300" Power="0.55"/>
+    <SteadyState Duration="180" Power="0.85"/>
+    <SteadyState Duration="30" Power="1.05"/>
+    <SteadyState Duration="15" Power="1.2"/>
+    <SteadyState Duration="180" Power="0.85"/>
+    <SteadyState Duration="30" Power="1.05"/>
+    <SteadyState Duration="15" Power="1.2"/>
+    <SteadyState Duration="180" Power="0.85"/>
+    <SteadyState Duration="30" Power="1.05"/>
+    <SteadyState Duration="15" Power="1.2"/>
+    <SteadyState Duration="180" Power="0.85"/>
+    <SteadyState Duration="30" Power="1.05"/>
+    <SteadyState Duration="15" Power="1.2"/>
+    <Cooldown Duration="300" PowerLow="0.55" PowerHigh="0.35"/>
+  </workout>
+</workout_file>

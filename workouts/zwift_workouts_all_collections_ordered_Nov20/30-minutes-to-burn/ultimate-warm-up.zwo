@@ -1,0 +1,18 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Ultimate Warm Up</name>
+  <description>16min Zwift workout in 30 minutes to burn, 17 stress points, mostly Tempo, with Anaerobic capacity efforts. This session is the ultimate warm-up…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="120" Power="0.48"/>
+    <SteadyState Duration="120" Power="0.58"/>
+    <SteadyState Duration="120" Power="0.68"/>
+    <SteadyState Duration="120" Power="0.78"/>
+    <SteadyState Duration="120" Power="0.88"/>
+    <SteadyState Duration="120" Power="0.98"/>
+    <SteadyState Duration="60" Power="0.55"/>
+    <SteadyState Duration="60" Power="1.18"/>
+    <Cooldown Duration="120" PowerLow="0.55" PowerHigh="0.35"/>
+  </workout>
+</workout_file>

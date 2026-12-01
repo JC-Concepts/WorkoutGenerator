@@ -1,0 +1,38 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Intensive Aerobic x 4</name>
+  <description>1hr 27min Zwift workout in Threshold, 102 stress points, mostly Lactate threshold. Warm up, then complete 4 x 11min @ 100%, 97%, 94% and 91%…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="60" Power="0.53"/>
+    <SteadyState Duration="60" Power="0.56"/>
+    <SteadyState Duration="60" Power="0.59"/>
+    <SteadyState Duration="60" Power="0.62"/>
+    <SteadyState Duration="60" Power="0.64"/>
+    <SteadyState Duration="60" Power="0.67"/>
+    <SteadyState Duration="60" Power="0.7"/>
+    <SteadyState Duration="60" Power="0.73"/>
+    <SteadyState Duration="60" Power="0.76"/>
+    <SteadyState Duration="180" Power="0.55"/>
+    <SteadyState Duration="660" Power="1.01"/>
+    <SteadyState Duration="300" Power="0.55"/>
+    <SteadyState Duration="660" Power="0.97"/>
+    <SteadyState Duration="300" Power="0.55"/>
+    <SteadyState Duration="660" Power="0.95"/>
+    <SteadyState Duration="300" Power="0.55"/>
+    <SteadyState Duration="660" Power="0.91"/>
+    <SteadyState Duration="300" Power="0.55"/>
+    <SteadyState Duration="60" Power="0.76"/>
+    <SteadyState Duration="60" Power="0.73"/>
+    <SteadyState Duration="60" Power="0.7"/>
+    <SteadyState Duration="60" Power="0.67"/>
+    <SteadyState Duration="60" Power="0.64"/>
+    <SteadyState Duration="60" Power="0.62"/>
+    <SteadyState Duration="60" Power="0.59"/>
+    <SteadyState Duration="60" Power="0.56"/>
+    <SteadyState Duration="60" Power="0.53"/>
+    <SteadyState Duration="60" Power="0.5"/>
+  </workout>
+</workout_file>

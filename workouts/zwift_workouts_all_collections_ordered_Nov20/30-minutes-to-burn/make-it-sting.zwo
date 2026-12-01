@@ -1,0 +1,32 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Make It Sting</name>
+  <description>16min Zwift workout in 30 minutes to burn, 21 stress points, mostly Endurance and Anaerobic capacity. Welcome to Make It Sting!</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="60" Power="0.6"/>
+    <SteadyState Duration="60" Power="0.7"/>
+    <SteadyState Duration="60" Power="0.6"/>
+    <SteadyState Duration="60" Power="0.7"/>
+    <SteadyState Duration="60" Power="0.6"/>
+    <SteadyState Duration="60" Power="0.7"/>
+    <SteadyState Duration="90" Power="0.55"/>
+    <SteadyState Duration="20" Power="1.65"/>
+    <SteadyState Duration="40" Power="0.55"/>
+    <SteadyState Duration="20" Power="1.65"/>
+    <SteadyState Duration="40" Power="0.55"/>
+    <SteadyState Duration="20" Power="1.65"/>
+    <SteadyState Duration="40" Power="0.55"/>
+    <SteadyState Duration="20" Power="1.65"/>
+    <SteadyState Duration="40" Power="0.55"/>
+    <SteadyState Duration="20" Power="1.65"/>
+    <SteadyState Duration="40" Power="0.55"/>
+    <SteadyState Duration="20" Power="1.65"/>
+    <SteadyState Duration="40" Power="0.55"/>
+    <SteadyState Duration="20" Power="1.65"/>
+    <SteadyState Duration="40" Power="0.55"/>
+    <SteadyState Duration="20" Power="1.65"/>
+    <SteadyState Duration="40" Power="0.55"/>
+  </workout>
+</workout_file>

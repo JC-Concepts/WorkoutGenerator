@@ -1,0 +1,39 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Over The Top</name>
+  <description>1hr 5min Zwift workout in 60-90 minutes to burn, 65 stress points, mostly Tempo and Lactate threshold, with VO2max efforts. Yes, these is what I consider…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="510" PowerLow="0.45" PowerHigh="0.65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.8" OffPower="0.55" Repeat="4"/>
+    <SteadyState Duration="20" Power="1"/>
+    <SteadyState Duration="20" Power="1.1"/>
+    <SteadyState Duration="20" Power="1.2"/>
+    <SteadyState Duration="60" Power="0.55"/>
+    <SteadyState Duration="20" Power="1"/>
+    <SteadyState Duration="20" Power="1.1"/>
+    <SteadyState Duration="20" Power="1.2"/>
+    <SteadyState Duration="60" Power="0.55"/>
+    <SteadyState Duration="20" Power="1"/>
+    <SteadyState Duration="20" Power="1.1"/>
+    <SteadyState Duration="20" Power="1.2"/>
+    <SteadyState Duration="60" Power="0.55"/>
+    <SteadyState Duration="240" Power="0.55"/>
+    <SteadyState Duration="120" Power="0.9" Cadence="90"/>
+    <SteadyState Duration="120" Power="1" Cadence="65"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="85"/>
+    <SteadyState Duration="120" Power="0.7" Cadence="95"/>
+    <SteadyState Duration="180" Power="0.55"/>
+    <SteadyState Duration="180" Power="0.9" Cadence="90"/>
+    <SteadyState Duration="90" Power="1.05" Cadence="65"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="80"/>
+    <SteadyState Duration="120" Power="0.7" Cadence="95"/>
+    <SteadyState Duration="180" Power="0.55"/>
+    <SteadyState Duration="180" Power="0.9" Cadence="90"/>
+    <SteadyState Duration="60" Power="1.1" Cadence="65"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="75"/>
+    <SteadyState Duration="120" Power="0.7" Cadence="95"/>
+    <Cooldown Duration="300" PowerLow="0.55" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

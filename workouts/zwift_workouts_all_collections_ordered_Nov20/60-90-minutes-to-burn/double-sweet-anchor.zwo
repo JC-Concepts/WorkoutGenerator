@@ -1,0 +1,16 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Double Sweet Anchor</name>
+  <description>1hr 10min Zwift workout in 60-90 minutes to burn, 77 stress points, mostly Lactate threshold and Endurance. Two solid 20-minute sweet spot blocks with…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.45" PowerHigh="0.7"/>
+    <SteadyState Duration="120" Power="0.82"/>
+    <SteadyState Duration="180" Power="0.6"/>
+    <SteadyState Duration="1200" Power="0.9"/>
+    <SteadyState Duration="300" Power="0.6"/>
+    <SteadyState Duration="1200" Power="0.9"/>
+    <Cooldown Duration="600" PowerLow="0.65" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

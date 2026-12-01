@@ -1,0 +1,18 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Hard Starts</name>
+  <description>42min Zwift workout in Climbing, 47 stress points, mostly Lactate threshold and Endurance, with Anaerobic capacity efforts. Today's workout is all about…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.4" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="10" OffDuration="50" OnPower="1.5" OffPower="0.65" Repeat="2" OnCadence="110" OffCadence="85"/>
+    <SteadyState Duration="180" Power="0.5" Cadence="85"/>
+    <IntervalsT OnDuration="30" OffDuration="390" OnPower="1.25" OffPower="0.9" Repeat="1" OnCadence="105" OffCadence="90"/>
+    <SteadyState Duration="180" Power="0.65" Cadence="90"/>
+    <IntervalsT OnDuration="30" OffDuration="390" OnPower="1.25" OffPower="0.9" Repeat="1" OnCadence="105" OffCadence="90"/>
+    <SteadyState Duration="180" Power="0.65" Cadence="90"/>
+    <IntervalsT OnDuration="30" OffDuration="390" OnPower="1.25" OffPower="0.9" Repeat="1" OnCadence="105" OffCadence="90"/>
+    <Cooldown Duration="300" PowerLow="0.65" PowerHigh="0.4"/>
+  </workout>
+</workout_file>

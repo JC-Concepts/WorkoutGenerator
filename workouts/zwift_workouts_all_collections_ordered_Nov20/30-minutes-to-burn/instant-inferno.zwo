@@ -1,0 +1,43 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Instant Inferno</name>
+  <description>18min Zwift workout in 30 minutes to burn, 21 stress points, mostly Endurance and Tempo, with Lactate threshold efforts. Quick 18 minute high intensity…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="60" PowerLow="0.65" PowerHigh="0.8"/>
+    <SteadyState Duration="30" Power="0.76"/>
+    <SteadyState Duration="30" Power="0.82"/>
+    <SteadyState Duration="30" Power="0.75"/>
+    <SteadyState Duration="30" Power="0.84"/>
+    <SteadyState Duration="30" Power="0.74"/>
+    <SteadyState Duration="30" Power="0.86"/>
+    <SteadyState Duration="30" Power="0.73"/>
+    <SteadyState Duration="30" Power="0.88"/>
+    <SteadyState Duration="30" Power="0.72"/>
+    <SteadyState Duration="30" Power="0.9"/>
+    <SteadyState Duration="30" Power="0.71"/>
+    <SteadyState Duration="30" Power="0.92"/>
+    <SteadyState Duration="30" Power="0.7"/>
+    <SteadyState Duration="30" Power="0.94"/>
+    <SteadyState Duration="30" Power="0.69"/>
+    <SteadyState Duration="30" Power="0.96"/>
+    <SteadyState Duration="30" Power="0.7"/>
+    <SteadyState Duration="30" Power="0.94"/>
+    <SteadyState Duration="30" Power="0.72"/>
+    <SteadyState Duration="30" Power="0.92"/>
+    <SteadyState Duration="30" Power="0.74"/>
+    <SteadyState Duration="30" Power="0.9"/>
+    <SteadyState Duration="30" Power="0.76"/>
+    <SteadyState Duration="30" Power="0.88"/>
+    <SteadyState Duration="30" Power="0.78"/>
+    <SteadyState Duration="30" Power="0.92"/>
+    <SteadyState Duration="30" Power="0.8"/>
+    <SteadyState Duration="30" Power="0.96"/>
+    <SteadyState Duration="30" Power="0.82"/>
+    <SteadyState Duration="30" Power="1"/>
+    <SteadyState Duration="30" Power="0.84"/>
+    <SteadyState Duration="30" Power="1.04"/>
+    <Cooldown Duration="60" PowerLow="0.74" PowerHigh="0.65"/>
+  </workout>
+</workout_file>

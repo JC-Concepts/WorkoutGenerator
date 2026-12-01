@@ -1,0 +1,31 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>2x(4x2min) Threshold Fun</name>
+  <description>1hr Zwift workout in Threshold, 58 stress points, mostly Lactate threshold and Endurance. This workout is designed to give you a solid deposit while…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.45" PowerHigh="0.65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.8" OffPower="0.55" Repeat="5"/>
+    <SteadyState Duration="240" Power="0.75"/>
+    <SteadyState Duration="40" Power="0.8"/>
+    <SteadyState Duration="40" Power="0.9"/>
+    <SteadyState Duration="40" Power="1"/>
+    <SteadyState Duration="60" Power="0.55"/>
+    <SteadyState Duration="40" Power="0.8"/>
+    <SteadyState Duration="40" Power="0.9"/>
+    <SteadyState Duration="40" Power="1"/>
+    <SteadyState Duration="60" Power="0.55"/>
+    <SteadyState Duration="40" Power="0.8"/>
+    <SteadyState Duration="40" Power="0.9"/>
+    <SteadyState Duration="40" Power="1"/>
+    <SteadyState Duration="60" Power="0.55"/>
+    <SteadyState Duration="40" Power="0.8"/>
+    <SteadyState Duration="40" Power="0.9"/>
+    <SteadyState Duration="40" Power="1"/>
+    <SteadyState Duration="60" Power="0.55"/>
+    <SteadyState Duration="240" Power="0.75"/>
+    <IntervalsT OnDuration="120" OffDuration="60" OnPower="1" OffPower="0.55" Repeat="4"/>
+    <Cooldown Duration="480" PowerLow="0.55" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

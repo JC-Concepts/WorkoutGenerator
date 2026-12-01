@@ -1,0 +1,17 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Ruckus</name>
+  <description>1hr Zwift workout in 60-90 minutes to burn, 74 stress points, mostly Lactate threshold and Endurance. Stand up and make some noise... Or power!</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.4" PowerHigh="0.65"/>
+    <SteadyState Duration="300" Power="0.65" Cadence="95"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="100"/>
+    <SteadyState Duration="120" Power="0.55" Cadence="85"/>
+    <IntervalsT OnDuration="120" OffDuration="60" OnPower="1" OffPower="0.75" Repeat="7" OnCadence="90" OffCadence="70"/>
+    <SteadyState Duration="180" Power="0.55"/>
+    <IntervalsT OnDuration="120" OffDuration="60" OnPower="1" OffPower="0.75" Repeat="6" OnCadence="90" OffCadence="70"/>
+    <Cooldown Duration="180" PowerLow="0.74" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

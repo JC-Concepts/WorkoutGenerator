@@ -1,0 +1,22 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Intermittent</name>
+  <description>1hr 2min Zwift workout in Threshold, 61 stress points, mostly Tempo and Endurance, with Lactate threshold efforts. Intermittent: This training is a way…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.4" PowerHigh="0.73" Cadence="85"/>
+    <SteadyState Duration="300" Power="0.88" Cadence="90"/>
+    <SteadyState Duration="120" Power="0.53" Cadence="85"/>
+    <IntervalsT OnDuration="120" OffDuration="30" OnPower="0.88" OffPower="0.88" Repeat="2" OnCadence="90" OffCadence="105"/>
+    <SteadyState Duration="120" Power="0.53" Cadence="85"/>
+    <SteadyState Duration="300" Power="0.88" Cadence="95"/>
+    <SteadyState Duration="120" Power="0.53" Cadence="85"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1" OffPower="0.73" Repeat="6" OnCadence="100" OffCadence="85"/>
+    <SteadyState Duration="240" Power="0.53" Cadence="85"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1" OffPower="0.73" Repeat="6" OnCadence="70" OffCadence="90"/>
+    <SteadyState Duration="240" Power="0.53" Cadence="85"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1" OffPower="0.73" Repeat="6" OnCadence="100" OffCadence="85"/>
+    <Cooldown Duration="300" PowerLow="0.53" PowerHigh="0.4" Cadence="85"/>
+  </workout>
+</workout_file>

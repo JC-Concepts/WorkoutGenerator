@@ -1,0 +1,11 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>The Gorby</name>
+  <description>1hr Zwift workout in 60-90 minutes to burn, 81 stress points, mostly VO2max. AKA 'The Quitter'. This is a tough workout that you may be unable to finish.</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.3" PowerHigh="0.8"/>
+    <IntervalsT OnDuration="300" OffDuration="300" OnPower="1.1" OffPower="0.55" Repeat="5"/>
+  </workout>
+</workout_file>

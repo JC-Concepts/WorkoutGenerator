@@ -1,0 +1,27 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Halvfems</name>
+  <description>1hr 2min Zwift workout in Threshold, 68 stress points, mostly Lactate threshold. Named after the number 90 in Danish, this workout is focused sweet spot…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="420" PowerLow="0.25" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="0.95" OffPower="0.5" Repeat="1" OnCadence="95" OffCadence="85"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1.05" OffPower="0.5" Repeat="1" OnCadence="105" OffCadence="85"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1.15" OffPower="0.5" Repeat="1" OnCadence="115" OffCadence="85"/>
+    <SteadyState Duration="120" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="720" Power="0.9" Cadence="90"/>
+    <SteadyState Duration="240" Power="0.55" Cadence="85"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.9" Repeat="6" OnCadence="60" OffCadence="90"/>
+    <SteadyState Duration="240" Power="0.55" Cadence="85"/>
+    <SteadyState Duration="120" Power="0.9" Cadence="100"/>
+    <SteadyState Duration="60" Power="0.9" Cadence="65"/>
+    <SteadyState Duration="120" Power="0.9" Cadence="100"/>
+    <SteadyState Duration="60" Power="0.9" Cadence="65"/>
+    <SteadyState Duration="120" Power="0.9" Cadence="100"/>
+    <SteadyState Duration="60" Power="0.9" Cadence="65"/>
+    <SteadyState Duration="120" Power="0.9" Cadence="100"/>
+    <SteadyState Duration="60" Power="0.9" Cadence="65"/>
+    <Cooldown Duration="360" PowerLow="0.55" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

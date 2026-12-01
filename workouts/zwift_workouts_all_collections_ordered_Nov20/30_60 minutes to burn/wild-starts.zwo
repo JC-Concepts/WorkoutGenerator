@@ -1,0 +1,20 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Wild Starts</name>
+  <description>55min Zwift workout in 30-60 minutes to burn, 69 stress points, mostly Lactate threshold and Tempo, with Anaerobic capacity efforts. A Zwift race start…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="480" PowerLow="0.5" PowerHigh="0.8"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <SteadyState Duration="60" Power="1.5" Cadence="110"/>
+    <Ramp Duration="540" PowerLow="0.88" PowerHigh="0.95" Cadence="85"/>
+    <SteadyState Duration="300" Power="0.55"/>
+    <SteadyState Duration="45" Power="1.5" Cadence="110"/>
+    <Ramp Duration="555" PowerLow="0.88" PowerHigh="0.95" Cadence="85"/>
+    <SteadyState Duration="300" Power="0.55"/>
+    <SteadyState Duration="30" Power="1.5" Cadence="110"/>
+    <Ramp Duration="570" PowerLow="0.88" PowerHigh="0.95" Cadence="85"/>
+    <Cooldown Duration="300" PowerLow="0.5" PowerHigh="0.3"/>
+  </workout>
+</workout_file>

@@ -1,0 +1,24 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Cameron Wurf: All-Rounder</name>
+  <description>1hr Zwift workout in Threshold, 59 stress points, mostly Tempo, with VO2max efforts. The world-record holder of the bike in the Ironman World…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="480" PowerLow="0.55" PowerHigh="0.7"/>
+    <IntervalsT OnDuration="60" OffDuration="120" OnPower="1.1" OffPower="0.55" Repeat="3"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <SteadyState Duration="480" Power="0.8"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <SteadyState Duration="180" Power="0.55"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <SteadyState Duration="480" Power="0.8"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <SteadyState Duration="180" Power="0.55"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <SteadyState Duration="480" Power="0.8"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <Cooldown Duration="300" PowerLow="0.65" PowerHigh="0.5"/>
+  </workout>
+</workout_file>

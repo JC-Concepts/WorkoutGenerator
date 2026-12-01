@@ -1,0 +1,20 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Novanta</name>
+  <description>1hr Zwift workout in Threshold, 70 stress points, mostly Lactate threshold. Named after the number 90 in Italian, this workout is focused sweet spot…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="420" PowerLow="0.25" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="0.95" OffPower="0.5" Repeat="1" OnCadence="95" OffCadence="85"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1.05" OffPower="0.5" Repeat="1" OnCadence="105" OffCadence="85"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1.15" OffPower="0.5" Repeat="1" OnCadence="115" OffCadence="85"/>
+    <SteadyState Duration="120" Power="0.5" Cadence="85"/>
+    <IntervalsT OnDuration="240" OffDuration="60" OnPower="0.9" OffPower="0.9" Repeat="4" OnCadence="90" OffCadence="65"/>
+    <SteadyState Duration="180" Power="0.55" Cadence="85"/>
+    <SteadyState Duration="300" Power="0.9" Cadence="90"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.9" Repeat="5" OnCadence="100" OffCadence="70"/>
+    <SteadyState Duration="300" Power="0.9" Cadence="90"/>
+    <Cooldown Duration="300" PowerLow="0.55" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

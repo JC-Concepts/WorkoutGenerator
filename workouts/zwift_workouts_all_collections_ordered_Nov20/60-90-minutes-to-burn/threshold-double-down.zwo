@@ -1,0 +1,16 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Threshold Double Down</name>
+  <description>1hr 10min Zwift workout in 60-90 minutes to burn, 93 stress points, mostly Lactate threshold. Two solid 20-minute threshold blocks with recovery between.</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.45" PowerHigh="0.7"/>
+    <SteadyState Duration="120" Power="0.85"/>
+    <SteadyState Duration="180" Power="0.6"/>
+    <SteadyState Duration="1200" Power="1"/>
+    <SteadyState Duration="300" Power="0.55"/>
+    <SteadyState Duration="1200" Power="1"/>
+    <Cooldown Duration="600" PowerLow="0.65" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

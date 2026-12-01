@@ -1,0 +1,21 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Anaerobic Hammer Session</name>
+  <description>45min Zwift workout in 30-60 minutes to burn, 55 stress points, mostly Anaerobic capacity and Endurance. Four rounds of hard 2-minute efforts with…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.45" PowerHigh="0.7"/>
+    <SteadyState Duration="120" Power="0.85"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="120" Power="1.3"/>
+    <SteadyState Duration="240" Power="0.45"/>
+    <SteadyState Duration="120" Power="1.3"/>
+    <SteadyState Duration="240" Power="0.45"/>
+    <SteadyState Duration="120" Power="1.3"/>
+    <SteadyState Duration="240" Power="0.45"/>
+    <SteadyState Duration="120" Power="1.3"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <Cooldown Duration="420" PowerLow="0.65" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

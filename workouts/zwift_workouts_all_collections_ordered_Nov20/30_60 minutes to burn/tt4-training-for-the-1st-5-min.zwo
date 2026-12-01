@@ -1,0 +1,35 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>TT#4 Training for the 1st 5 min</name>
+  <description>49min Zwift workout in 30-60 minutes to burn, 45 stress points, mostly Lactate threshold and Endurance. This workout has the goal to help the…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="900" PowerLow="0.4" PowerHigh="0.75"/>
+    <SteadyState Duration="120" Power="0.51"/>
+    <Ramp Duration="30" PowerLow="0.55" PowerHigh="1"/>
+    <SteadyState Duration="90" Power="1"/>
+    <SteadyState Duration="120" Power="0.28"/>
+    <Ramp Duration="30" PowerLow="0.55" PowerHigh="1"/>
+    <SteadyState Duration="90" Power="1"/>
+    <SteadyState Duration="120" Power="0.28"/>
+    <Ramp Duration="30" PowerLow="0.55" PowerHigh="1"/>
+    <SteadyState Duration="90" Power="1"/>
+    <SteadyState Duration="120" Power="0.28"/>
+    <Ramp Duration="30" PowerLow="0.55" PowerHigh="1"/>
+    <SteadyState Duration="90" Power="1"/>
+    <SteadyState Duration="120" Power="0.28"/>
+    <Ramp Duration="30" PowerLow="0.55" PowerHigh="1"/>
+    <SteadyState Duration="90" Power="1"/>
+    <SteadyState Duration="120" Power="0.28"/>
+    <Ramp Duration="30" PowerLow="0.55" PowerHigh="1"/>
+    <SteadyState Duration="90" Power="1"/>
+    <SteadyState Duration="120" Power="0.28"/>
+    <Ramp Duration="30" PowerLow="0.55" PowerHigh="1"/>
+    <SteadyState Duration="90" Power="1"/>
+    <SteadyState Duration="120" Power="0.28"/>
+    <Ramp Duration="30" PowerLow="0.55" PowerHigh="1"/>
+    <SteadyState Duration="90" Power="1"/>
+    <SteadyState Duration="120" Power="0.28"/>
+  </workout>
+</workout_file>

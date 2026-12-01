@@ -1,0 +1,31 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Climbing Adaption</name>
+  <description>53min Zwift workout in Climbing, 57 stress points, mostly Tempo, with Anaerobic capacity efforts. Steady tempo efforts are great, but by incorporating…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="180" Power="0.5" Cadence="85"/>
+    <IntervalsT OnDuration="10" OffDuration="50" OnPower="1.5" OffPower="0.5" Repeat="4" OnCadence="100" OffCadence="90"/>
+    <Ramp Duration="180" PowerLow="0.6" PowerHigh="0.75" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.5" Cadence="85"/>
+    <Ramp Duration="30" PowerLow="1.06" PowerHigh="1.2" Cadence="100"/>
+    <Ramp Duration="210" PowerLow="0.76" PowerHigh="0.9" Cadence="90"/>
+    <Ramp Duration="30" PowerLow="1.06" PowerHigh="1.2" Cadence="100"/>
+    <Ramp Duration="210" PowerLow="0.76" PowerHigh="0.9" Cadence="90"/>
+    <Ramp Duration="30" PowerLow="1.06" PowerHigh="1.2" Cadence="100"/>
+    <Ramp Duration="210" PowerLow="0.76" PowerHigh="0.9" Cadence="90"/>
+    <Ramp Duration="30" PowerLow="1.06" PowerHigh="1.2" Cadence="100"/>
+    <Ramp Duration="210" PowerLow="0.76" PowerHigh="0.9" Cadence="90"/>
+    <SteadyState Duration="300" Power="0.5" Cadence="85"/>
+    <Ramp Duration="30" PowerLow="1.06" PowerHigh="1.2" Cadence="100"/>
+    <Ramp Duration="210" PowerLow="0.76" PowerHigh="0.9" Cadence="90"/>
+    <Ramp Duration="30" PowerLow="1.06" PowerHigh="1.2" Cadence="100"/>
+    <Ramp Duration="210" PowerLow="0.76" PowerHigh="0.9" Cadence="90"/>
+    <Ramp Duration="30" PowerLow="1.06" PowerHigh="1.2" Cadence="100"/>
+    <Ramp Duration="210" PowerLow="0.76" PowerHigh="0.9" Cadence="90"/>
+    <Ramp Duration="30" PowerLow="1.06" PowerHigh="1.2" Cadence="100"/>
+    <Ramp Duration="210" PowerLow="0.76" PowerHigh="0.9" Cadence="90"/>
+    <Cooldown Duration="180" PowerLow="0.7" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

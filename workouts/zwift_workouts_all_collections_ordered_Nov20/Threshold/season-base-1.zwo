@@ -1,0 +1,21 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Season Base #1</name>
+  <description>59min Zwift workout in Threshold, 69 stress points, mostly Tempo and Lactate threshold, with VO2max efforts. A set of long intervals focused on endurance…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="60" Power="0.5"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.5" OffPower="0.91" Repeat="2"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.5" OffPower="1.07" Repeat="2"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="360" Power="0.98"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <SteadyState Duration="360" Power="0.98"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <SteadyState Duration="360" Power="0.98"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <SteadyState Duration="1200" Power="0.78"/>
+    <Cooldown Duration="300" PowerLow="0.75" PowerHigh="0.5"/>
+  </workout>
+</workout_file>

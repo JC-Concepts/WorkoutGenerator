@@ -1,0 +1,18 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Openers</name>
+  <description>1hr 7min Zwift workout in 60-90 minutes to burn, 51 stress points, mostly Lactate threshold and Anaerobic capacity. Look who get's to do some "openers"…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="480" PowerLow="0.45" PowerHigh="0.65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.8" OffPower="0.55" Repeat="3"/>
+    <IntervalsT OnDuration="120" OffDuration="120" OnPower="0.9" OffPower="0.55" Repeat="3"/>
+    <IntervalsT OnDuration="20" OffDuration="100" OnPower="1.2" OffPower="0.55" Repeat="4"/>
+    <SteadyState Duration="210" Power="0.5"/>
+    <IntervalsT OnDuration="20" OffDuration="100" OnPower="1.2" OffPower="0.55" Repeat="4"/>
+    <SteadyState Duration="210" Power="0.5"/>
+    <IntervalsT OnDuration="20" OffDuration="100" OnPower="1.2" OffPower="0.55" Repeat="4"/>
+    <Cooldown Duration="600" PowerLow="0.55" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

@@ -1,0 +1,22 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>The McCarthy Special</name>
+  <description>1hr Zwift workout in 60-90 minutes to burn, 90 stress points, mostly Endurance, with Anaerobic capacity efforts. This is a workout with lots of anerobic…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.3" PowerHigh="0.7"/>
+    <SteadyState Duration="180" Power="1"/>
+    <SteadyState Duration="180" Power="1.12"/>
+    <SteadyState Duration="180" Power="1.25"/>
+    <SteadyState Duration="540" Power="0.6"/>
+    <SteadyState Duration="180" Power="1"/>
+    <SteadyState Duration="180" Power="1.12"/>
+    <SteadyState Duration="180" Power="1.25"/>
+    <SteadyState Duration="540" Power="0.6"/>
+    <SteadyState Duration="180" Power="1"/>
+    <SteadyState Duration="180" Power="1.12"/>
+    <SteadyState Duration="180" Power="1.25"/>
+    <Cooldown Duration="300" PowerLow="0.7" PowerHigh="0.3"/>
+  </workout>
+</workout_file>

@@ -1,0 +1,32 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Long Tempo Climb #1</name>
+  <description>1hr 1min Zwift workout in Climbing, 62 stress points, mostly Tempo and Lactate threshold, with VO2max efforts. Working your way into the longer climbs…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="60" Power="0.6"/>
+    <SteadyState Duration="60" Power="0.65"/>
+    <SteadyState Duration="60" Power="0.81"/>
+    <SteadyState Duration="60" Power="1.09"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="240" Power="0.9"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <Ramp Duration="180" PowerLow="0.76" PowerHigh="0.91"/>
+    <Ramp Duration="120" PowerLow="0.91" PowerHigh="1.06" Cadence="70"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <Ramp Duration="180" PowerLow="0.76" PowerHigh="0.91"/>
+    <Ramp Duration="120" PowerLow="0.91" PowerHigh="1.06" Cadence="70"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <Ramp Duration="180" PowerLow="0.76" PowerHigh="0.91"/>
+    <Ramp Duration="120" PowerLow="0.91" PowerHigh="1.06" Cadence="70"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <Ramp Duration="180" PowerLow="0.76" PowerHigh="0.91"/>
+    <Ramp Duration="120" PowerLow="0.91" PowerHigh="1.06" Cadence="70"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <Ramp Duration="180" PowerLow="0.76" PowerHigh="0.91"/>
+    <Ramp Duration="120" PowerLow="0.91" PowerHigh="1.06" Cadence="70"/>
+    <SteadyState Duration="240" Power="0.5"/>
+  </workout>
+</workout_file>

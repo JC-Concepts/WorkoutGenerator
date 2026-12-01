@@ -1,0 +1,18 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>65rpm Strength Ramps</name>
+  <description>1hr 1min Zwift workout in Climbing, 51 stress points, mostly Tempo and Endurance, with Lactate threshold efforts. Welcome to another session of the Dirt…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="420" PowerLow="0.44" PowerHigh="0.75"/>
+    <SteadyState Duration="30" Power="1.09"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="30" Power="1.09"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <Ramp Duration="900" PowerLow="0.65" PowerHigh="0.92" Cadence="65"/>
+    <SteadyState Duration="300" Power="0.4"/>
+    <Ramp Duration="900" PowerLow="0.65" PowerHigh="0.92" Cadence="65"/>
+    <SteadyState Duration="600" Power="0.5"/>
+  </workout>
+</workout_file>

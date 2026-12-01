@@ -1,0 +1,27 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Ignite</name>
+  <description>25min Zwift workout in 30 minutes to burn, 36 stress points, mostly Endurance and Anaerobic capacity. Welcome to Ignite!</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="60" Power="0.58"/>
+    <SteadyState Duration="60" Power="0.63"/>
+    <SteadyState Duration="120" Power="0.68"/>
+    <SteadyState Duration="120" Power="0.73"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="30" Power="1.75"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <SteadyState Duration="30" Power="1.75"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <SteadyState Duration="30" Power="1.75"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <SteadyState Duration="30" Power="1.75"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <SteadyState Duration="30" Power="1.75"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <SteadyState Duration="30" Power="1.75"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <SteadyState Duration="180" Power="0.55"/>
+  </workout>
+</workout_file>

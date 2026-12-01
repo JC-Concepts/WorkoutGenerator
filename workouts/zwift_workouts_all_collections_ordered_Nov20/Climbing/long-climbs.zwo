@@ -1,0 +1,21 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Long Climbs</name>
+  <description>57min Zwift workout in Climbing, 63 stress points, mostly Lactate threshold and Tempo. Focusing on strength endurance work by completing steady, low…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="240" Power="0.5"/>
+    <IntervalsT OnDuration="10" OffDuration="50" OnPower="1.6" OffPower="0.5" Repeat="4"/>
+    <SteadyState Duration="180" Power="0.7"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="300" Power="0.9"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <Ramp Duration="360" PowerLow="0.8" PowerHigh="0.92" Cadence="75"/>
+    <SteadyState Duration="300" Power="0.92"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <Ramp Duration="720" PowerLow="0.75" PowerHigh="1.05" Cadence="75"/>
+    <SteadyState Duration="300" Power="0.92"/>
+    <SteadyState Duration="300" Power="0.5"/>
+  </workout>
+</workout_file>

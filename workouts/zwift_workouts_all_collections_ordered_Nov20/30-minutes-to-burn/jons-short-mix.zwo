@@ -1,0 +1,20 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Jon's Short Mix</name>
+  <description>30min Zwift workout in 30 minutes to burn, 45 stress points, mostly Endurance and Tempo, with Anaerobic capacity efforts. If you want to get a solid…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.3" PowerHigh="0.7"/>
+    <IntervalsT OnDuration="60" OffDuration="30" OnPower="1.5" OffPower="0.64" Repeat="2"/>
+    <SteadyState Duration="120" Power="0.75"/>
+    <SteadyState Duration="10" Power="3"/>
+    <SteadyState Duration="60" Power="0.75"/>
+    <SteadyState Duration="10" Power="3"/>
+    <SteadyState Duration="60" Power="0.75"/>
+    <SteadyState Duration="10" Power="3"/>
+    <SteadyState Duration="240" Power="0.6"/>
+    <SteadyState Duration="600" Power="0.89"/>
+    <Cooldown Duration="180" PowerLow="0.7" PowerHigh="0.3"/>
+  </workout>
+</workout_file>

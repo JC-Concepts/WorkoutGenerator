@@ -1,0 +1,12 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Pre-Race With Spin-Ups</name>
+  <description>45min Zwift workout in 30-60 minutes to burn, 32 stress points, mostly Endurance. It's finally come!</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.45" PowerHigh="0.65"/>
+    <IntervalsT OnDuration="360" OffDuration="10" OnPower="0.7" OffPower="1.2" Repeat="4"/>
+    <Cooldown Duration="600" PowerLow="0.55" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

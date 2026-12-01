@@ -1,0 +1,20 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>2004</name>
+  <description>51min Zwift workout in 30-60 minutes to burn, 57 stress points, mostly Lactate threshold and Tempo. Today's workout, '2004' is the first in a series of 6…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="480" PowerLow="0.35" PowerHigh="0.95"/>
+    <SteadyState Duration="120" Power="0.45"/>
+    <Ramp Duration="600" PowerLow="0.65" PowerHigh="1.05"/>
+    <IntervalsT OnDuration="60" OffDuration="30" OnPower="0.92" OffPower="1.02" Repeat="3"/>
+    <SteadyState Duration="30" Power="1.08"/>
+    <SteadyState Duration="300" Power="0.4"/>
+    <Ramp Duration="600" PowerLow="0.65" PowerHigh="1.05"/>
+    <IntervalsT OnDuration="60" OffDuration="30" OnPower="0.92" OffPower="1.02" Repeat="3"/>
+    <SteadyState Duration="30" Power="1.08"/>
+    <SteadyState Duration="30" Power="0.4"/>
+    <Cooldown Duration="300" PowerLow="0.6" PowerHigh="0.35"/>
+  </workout>
+</workout_file>

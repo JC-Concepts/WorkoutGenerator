@@ -1,0 +1,29 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>High Torque Hills</name>
+  <description>1hr Zwift workout in Climbing, 63 stress points, mostly Tempo, with VO2max efforts. Not every course is made up of gentle long climbs.</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="60" Power="0.6"/>
+    <SteadyState Duration="60" Power="0.65"/>
+    <SteadyState Duration="60" Power="0.81"/>
+    <SteadyState Duration="60" Power="1.09"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="240" Power="0.9"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <IntervalsT OnDuration="240" OffDuration="60" OnPower="0.8" OffPower="1.1" Repeat="1" OnCadence="70" OffCadence="60"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <IntervalsT OnDuration="240" OffDuration="60" OnPower="0.8" OffPower="1.1" Repeat="1" OnCadence="70" OffCadence="60"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <IntervalsT OnDuration="240" OffDuration="60" OnPower="0.8" OffPower="1.1" Repeat="1" OnCadence="70" OffCadence="60"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <IntervalsT OnDuration="240" OffDuration="60" OnPower="0.8" OffPower="1.1" Repeat="1" OnCadence="70" OffCadence="60"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <SteadyState Duration="240" Power="0.9"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <IntervalsT OnDuration="240" OffDuration="60" OnPower="0.8" OffPower="1.1" Repeat="1"/>
+    <SteadyState Duration="300" Power="0.5"/>
+  </workout>
+</workout_file>

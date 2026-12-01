@@ -1,0 +1,38 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Sneaky</name>
+  <description>1hr Zwift workout in 60-90 minutes to burn, 56 stress points, mostly Tempo, with Lactate threshold efforts. The kind of workout that "sneaks" up on you…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.4" PowerHigh="0.6"/>
+    <SteadyState Duration="300" Power="0.6" Cadence="95"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="90"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="90"/>
+    <SteadyState Duration="60" Power="0.55" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="60"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="60"/>
+    <SteadyState Duration="60" Power="0.55" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="90"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="90"/>
+    <SteadyState Duration="60" Power="0.55" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="60"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="60"/>
+    <SteadyState Duration="60" Power="0.55" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="90"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="90"/>
+    <SteadyState Duration="60" Power="0.55" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="60"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="60"/>
+    <SteadyState Duration="60" Power="0.55" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="90"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="90"/>
+    <SteadyState Duration="60" Power="0.55" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="60"/>
+    <SteadyState Duration="30" Power="0.95" Cadence="100"/>
+    <Ramp Duration="30" PowerLow="0.95" PowerHigh="1.2"/>
+    <SteadyState Duration="60" Power="0.55" Cadence="85"/>
+    <SteadyState Duration="300" Power="0.6" Cadence="90"/>
+    <Cooldown Duration="300" PowerLow="0.6" PowerHigh="0.4"/>
+  </workout>
+</workout_file>

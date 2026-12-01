@@ -1,0 +1,25 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Threshold #1</name>
+  <description>58min Zwift workout in Threshold, 67 stress points, mostly Lactate threshold. One aspect of performance that can be improved the most through correct…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="180" Power="0.5"/>
+    <IntervalsT OnDuration="10" OffDuration="50" OnPower="1.75" OffPower="0.5" Repeat="4"/>
+    <SteadyState Duration="180" Power="0.7"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="300" Power="0.85"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="300" Power="1.03"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="300" Power="1"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="300" Power="0.97"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="300" Power="0.94"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="300" Power="0.91"/>
+    <SteadyState Duration="300" Power="0.5"/>
+  </workout>
+</workout_file>

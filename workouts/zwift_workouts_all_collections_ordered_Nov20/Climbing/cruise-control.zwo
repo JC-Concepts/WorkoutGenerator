@@ -1,0 +1,31 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Cruise Control</name>
+  <description>41min Zwift workout in Climbing, 54 stress points, mostly Tempo and Lactate threshold, with VO2max efforts. This session is about maximizing your…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="180" Power="0.6"/>
+    <SteadyState Duration="120" Power="0.84"/>
+    <SteadyState Duration="60" Power="1.15"/>
+    <SteadyState Duration="120" Power="0.93"/>
+    <SteadyState Duration="120" Power="0.84"/>
+    <SteadyState Duration="60" Power="1.15"/>
+    <SteadyState Duration="120" Power="0.93"/>
+    <SteadyState Duration="180" Power="0.45"/>
+    <SteadyState Duration="120" Power="0.84"/>
+    <SteadyState Duration="60" Power="1.15"/>
+    <SteadyState Duration="120" Power="0.93"/>
+    <SteadyState Duration="120" Power="0.84"/>
+    <SteadyState Duration="60" Power="1.15"/>
+    <SteadyState Duration="120" Power="0.93"/>
+    <SteadyState Duration="180" Power="0.45"/>
+    <SteadyState Duration="120" Power="0.84"/>
+    <SteadyState Duration="60" Power="1.15"/>
+    <SteadyState Duration="120" Power="0.93"/>
+    <SteadyState Duration="120" Power="0.84"/>
+    <SteadyState Duration="60" Power="1.15"/>
+    <SteadyState Duration="120" Power="0.93"/>
+    <SteadyState Duration="120" Power="0.45"/>
+  </workout>
+</workout_file>

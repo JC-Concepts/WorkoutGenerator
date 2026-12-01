@@ -1,0 +1,21 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Threshold Power Forge</name>
+  <description>1hr 12min Zwift workout in 60-90 minutes to burn, 91 stress points, mostly Lactate threshold and Endurance. Four solid 10-minute threshold blocks with…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.45" PowerHigh="0.7"/>
+    <SteadyState Duration="120" Power="0.85"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <SteadyState Duration="600" Power="0.98"/>
+    <SteadyState Duration="180" Power="0.6"/>
+    <SteadyState Duration="600" Power="0.98"/>
+    <SteadyState Duration="180" Power="0.6"/>
+    <SteadyState Duration="600" Power="0.98"/>
+    <SteadyState Duration="180" Power="0.6"/>
+    <SteadyState Duration="600" Power="0.98"/>
+    <SteadyState Duration="180" Power="0.6"/>
+    <Cooldown Duration="360" PowerLow="0.65" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

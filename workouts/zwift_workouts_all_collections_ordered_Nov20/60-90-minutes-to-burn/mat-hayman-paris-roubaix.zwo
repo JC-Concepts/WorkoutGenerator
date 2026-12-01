@@ -1,0 +1,26 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Mat Hayman Paris-Roubaix</name>
+  <description>1hr 16min Zwift workout in 60-90 minutes to burn, 99 stress points, mostly Tempo, with Anaerobic capacity efforts. Pro cyclist Mat Hayman proved that…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.39" PowerHigh="0.62" Cadence="85"/>
+    <SteadyState Duration="10" Power="2.78" Cadence="105"/>
+    <SteadyState Duration="60" Power="0.64" Cadence="85"/>
+    <SteadyState Duration="10" Power="2.78" Cadence="105"/>
+    <SteadyState Duration="60" Power="0.64" Cadence="85"/>
+    <SteadyState Duration="10" Power="2.78" Cadence="105"/>
+    <SteadyState Duration="180" Power="0.75" Cadence="85"/>
+    <IntervalsT OnDuration="180" OffDuration="120" OnPower="0.85" OffPower="0.85" Repeat="4" OnCadence="95" OffCadence="65"/>
+    <SteadyState Duration="300" Power="0.5" Cadence="85"/>
+    <IntervalsT OnDuration="120" OffDuration="20" OnPower="0.88" OffPower="1.4" Repeat="6" OnCadence="95" OffCadence="105"/>
+    <SteadyState Duration="60" Power="1.1" Cadence="95"/>
+    <SteadyState Duration="300" Power="0.5" Cadence="85"/>
+    <IntervalsT OnDuration="120" OffDuration="20" OnPower="0.88" OffPower="1.4" Repeat="6" OnCadence="95" OffCadence="105"/>
+    <SteadyState Duration="30" Power="1.1" Cadence="95"/>
+    <SteadyState Duration="20" Power="1.2" Cadence="105"/>
+    <SteadyState Duration="10" Power="1.5" Cadence="120"/>
+    <Cooldown Duration="300" PowerLow="0.64" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

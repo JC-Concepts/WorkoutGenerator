@@ -1,0 +1,17 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Exemplar</name>
+  <description>1hr Zwift workout in Threshold, 72 stress points, mostly Lactate threshold and Tempo. One of the most challenging workouts in the plan, this is designed…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.4" PowerHigh="0.65"/>
+    <SteadyState Duration="300" Power="0.65" Cadence="95"/>
+    <SteadyState Duration="180" Power="0.8" Cadence="100"/>
+    <SteadyState Duration="120" Power="0.55" Cadence="85"/>
+    <IntervalsT OnDuration="480" OffDuration="120" OnPower="0.93" OffPower="0.88" Repeat="2" OnCadence="75" OffCadence="100"/>
+    <SteadyState Duration="180" Power="0.65" Cadence="85"/>
+    <IntervalsT OnDuration="120" OffDuration="120" OnPower="0.93" OffPower="0.88" Repeat="5" OnCadence="90" OffCadence="70"/>
+    <SteadyState Duration="120" Power="0.45"/>
+  </workout>
+</workout_file>

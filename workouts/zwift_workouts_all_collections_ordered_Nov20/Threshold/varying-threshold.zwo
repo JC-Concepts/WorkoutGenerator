@@ -1,0 +1,40 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Varying Threshold</name>
+  <description>1hr 11min Zwift workout in Threshold, 77 stress points, mostly Lactate threshold. Today's Varying Threshold session is centered around your threshold…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="420" PowerLow="0.44" PowerHigh="0.75"/>
+    <SteadyState Duration="30" Power="1.09"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="30" Power="1.09"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <SteadyState Duration="60" Power="0.9" Cadence="85"/>
+    <SteadyState Duration="60" Power="0.9" Cadence="65"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <SteadyState Duration="60" Power="0.9" Cadence="65"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <SteadyState Duration="60" Power="0.9" Cadence="65"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <SteadyState Duration="60" Power="0.9" Cadence="65"/>
+    <SteadyState Duration="90" Power="0.5"/>
+    <SteadyState Duration="360" Power="0.95"/>
+    <SteadyState Duration="90" Power="0.5"/>
+    <SteadyState Duration="180" Power="1"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <SteadyState Duration="60" Power="0.9" Cadence="85"/>
+    <SteadyState Duration="60" Power="0.9" Cadence="65"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <SteadyState Duration="60" Power="0.9" Cadence="65"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <SteadyState Duration="60" Power="0.9" Cadence="65"/>
+    <SteadyState Duration="60" Power="0.9"/>
+    <SteadyState Duration="60" Power="0.9" Cadence="65"/>
+    <SteadyState Duration="90" Power="0.5"/>
+    <SteadyState Duration="360" Power="0.95"/>
+    <SteadyState Duration="90" Power="0.5"/>
+    <SteadyState Duration="180" Power="1"/>
+    <SteadyState Duration="600" Power="0.5"/>
+  </workout>
+</workout_file>

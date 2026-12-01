@@ -1,0 +1,24 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Two Timer</name>
+  <description>56min Zwift workout in 30-60 minutes to burn, 62 stress points, mostly Lactate threshold and Endurance, with VO2max efforts. Todays workout contains some…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="420" PowerLow="0.44" PowerHigh="0.75"/>
+    <SteadyState Duration="30" Power="1.09"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="30" Power="1.09"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <Ramp Duration="300" PowerLow="0.6" PowerHigh="0.85" Cadence="60"/>
+    <Ramp Duration="300" PowerLow="0.85" PowerHigh="1.1"/>
+    <IntervalsT OnDuration="60" OffDuration="30" OnPower="0.92" OffPower="1.02" Repeat="3"/>
+    <SteadyState Duration="30" Power="1.15"/>
+    <SteadyState Duration="300" Power="0.4"/>
+    <Ramp Duration="300" PowerLow="0.6" PowerHigh="0.85" Cadence="60"/>
+    <Ramp Duration="300" PowerLow="0.85" PowerHigh="1.1"/>
+    <IntervalsT OnDuration="60" OffDuration="30" OnPower="0.92" OffPower="1.02" Repeat="3"/>
+    <SteadyState Duration="30" Power="1.15"/>
+    <SteadyState Duration="300" Power="0.4"/>
+  </workout>
+</workout_file>

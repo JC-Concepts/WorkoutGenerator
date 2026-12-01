@@ -1,0 +1,22 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>FTP Boosters</name>
+  <description>28min Zwift workout in Threshold, 41 stress points, mostly Lactate threshold, with Anaerobic capacity efforts. This session is all about increasing your…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="180" PowerLow="0.35" PowerHigh="0.55"/>
+    <IntervalsT OnDuration="105" OffDuration="15" OnPower="0.93" OffPower="1.48" Repeat="1"/>
+    <IntervalsT OnDuration="105" OffDuration="15" OnPower="0.93" OffPower="1.48" Repeat="1"/>
+    <IntervalsT OnDuration="105" OffDuration="15" OnPower="0.93" OffPower="1.48" Repeat="1"/>
+    <IntervalsT OnDuration="105" OffDuration="15" OnPower="0.93" OffPower="1.48" Repeat="1"/>
+    <IntervalsT OnDuration="105" OffDuration="15" OnPower="0.93" OffPower="1.48" Repeat="1"/>
+    <SteadyState Duration="180" Power="0.55"/>
+    <IntervalsT OnDuration="105" OffDuration="15" OnPower="0.93" OffPower="1.4" Repeat="1"/>
+    <IntervalsT OnDuration="105" OffDuration="15" OnPower="0.93" OffPower="1.4" Repeat="1"/>
+    <IntervalsT OnDuration="105" OffDuration="15" OnPower="0.93" OffPower="1.4" Repeat="1"/>
+    <IntervalsT OnDuration="105" OffDuration="15" OnPower="0.93" OffPower="1.4" Repeat="1"/>
+    <IntervalsT OnDuration="105" OffDuration="15" OnPower="0.93" OffPower="1.4" Repeat="1"/>
+    <Cooldown Duration="120" PowerLow="0.55" PowerHigh="0.35"/>
+  </workout>
+</workout_file>

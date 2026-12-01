@@ -1,0 +1,16 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>The Bernal</name>
+  <description>40min Zwift workout in Climbing, 45 stress points, mostly Lactate threshold and VO2max. Egan Bernal, the first Colombian to ever win the Tour de France…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="480" PowerLow="0.5" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1.15" OffPower="0.55" Repeat="2"/>
+    <SteadyState Duration="120" Power="0.55"/>
+    <IntervalsT OnDuration="120" OffDuration="60" OnPower="0.9" OffPower="1.05" Repeat="3" OnCadence="90" OffCadence="75"/>
+    <SteadyState Duration="300" Power="0.55"/>
+    <IntervalsT OnDuration="120" OffDuration="60" OnPower="0.9" OffPower="1.05" Repeat="3" OnCadence="90" OffCadence="75"/>
+    <Cooldown Duration="300" PowerLow="0.55" PowerHigh="0.35"/>
+  </workout>
+</workout_file>

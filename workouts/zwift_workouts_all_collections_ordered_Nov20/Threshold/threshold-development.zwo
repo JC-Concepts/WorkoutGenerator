@@ -1,0 +1,21 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Threshold Development</name>
+  <description>1hr 6min Zwift workout in Threshold, 73 stress points, mostly Tempo and Lactate threshold. Threshold Development: This training is targeting the increase…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.4" PowerHigh="0.73" Cadence="85"/>
+    <SteadyState Duration="120" Power="0.73" Cadence="90"/>
+    <SteadyState Duration="120" Power="0.88" Cadence="95"/>
+    <SteadyState Duration="60" Power="1" Cadence="100"/>
+    <SteadyState Duration="300" Power="0.53" Cadence="85"/>
+    <IntervalsT OnDuration="180" OffDuration="180" OnPower="0.86" OffPower="0.89" Repeat="2" OnCadence="60" OffCadence="90"/>
+    <SteadyState Duration="360" Power="0.53" Cadence="85"/>
+    <IntervalsT OnDuration="180" OffDuration="180" OnPower="0.86" OffPower="0.89" Repeat="2" OnCadence="60" OffCadence="90"/>
+    <SteadyState Duration="300" Power="1" Cadence="95"/>
+    <SteadyState Duration="180" Power="0.53" Cadence="85"/>
+    <SteadyState Duration="300" Power="1" Cadence="95"/>
+    <Cooldown Duration="180" PowerLow="0.53" PowerHigh="0.4" Cadence="85"/>
+  </workout>
+</workout_file>

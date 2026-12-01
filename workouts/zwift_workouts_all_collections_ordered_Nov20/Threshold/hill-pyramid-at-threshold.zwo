@@ -1,0 +1,29 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Hill Pyramid At Threshold</name>
+  <description>1hr 18min Zwift workout in Threshold, 79 stress points, mostly Lactate threshold and Endurance. 4-3-2-1 hill pyramid is up today.</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="900" PowerLow="0.45" PowerHigh="0.85"/>
+    <SteadyState Duration="60" Power="0.55"/>
+    <IntervalsT OnDuration="30" OffDuration="60" OnPower="1" OffPower="0.5" Repeat="4"/>
+    <SteadyState Duration="240" Power="1" Cadence="90"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="180" Power="1" Cadence="85"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="120" Power="1" Cadence="80"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="60" Power="1" Cadence="75"/>
+    <SteadyState Duration="240" Power="0.5"/>
+    <SteadyState Duration="60" Power="1"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="120" Power="1" Cadence="80"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="180" Power="1" Cadence="85"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="240" Power="1" Cadence="90"/>
+    <SteadyState Duration="300" Power="0.55"/>
+    <Cooldown Duration="900" PowerLow="0.85" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

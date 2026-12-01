@@ -1,0 +1,14 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>FTP w/ Bursts</name>
+  <description>53min Zwift workout in Threshold, 71 stress points, mostly Lactate threshold, with Anaerobic capacity efforts. Riding at FTP, close to the edge of…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.25" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.75" OffPower="0.5" Repeat="3"/>
+    <SteadyState Duration="120" Power="1"/>
+    <IntervalsT OnDuration="10" OffDuration="120" OnPower="1.3" OffPower="1" Repeat="12"/>
+    <Cooldown Duration="540" PowerLow="0.75" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

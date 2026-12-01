@@ -1,0 +1,16 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>HIIT 80% FTP #2</name>
+  <description>45min Zwift workout in Sweet Spot, 43 stress points, mostly Tempo, with Lactate threshold efforts. Building upon your earlier HIIT 80% session, today we…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="180" Power="0.5"/>
+    <IntervalsT OnDuration="10" OffDuration="50" OnPower="1.75" OffPower="0.5" Repeat="4" OnCadence="110" OffCadence="80"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="300" Power="0.9" Cadence="95"/>
+    <SteadyState Duration="180" Power="0.5" Cadence="85"/>
+    <IntervalsT OnDuration="300" OffDuration="60" OnPower="0.8" OffPower="0.61" Repeat="4"/>
+    <SteadyState Duration="240" Power="0.5" Cadence="85"/>
+  </workout>
+</workout_file>

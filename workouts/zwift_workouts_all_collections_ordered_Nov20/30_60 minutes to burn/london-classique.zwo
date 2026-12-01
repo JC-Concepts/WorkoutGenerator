@@ -1,0 +1,36 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>London Classique</name>
+  <description>56min Zwift workout in 30-60 minutes to burn, 82 stress points, mostly Lactate threshold, with Anaerobic capacity efforts. A race simulation on London…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="420" PowerLow="0.5" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="1.1" OffPower="0.55" Repeat="2" OnCadence="110" OffCadence="85"/>
+    <SteadyState Duration="60" Power="0.55"/>
+    <SteadyState Duration="20" Power="1.5"/>
+    <SteadyState Duration="60" Power="1"/>
+    <SteadyState Duration="30" Power="0.65"/>
+    <SteadyState Duration="180" Power="0.9"/>
+    <SteadyState Duration="20" Power="1.3"/>
+    <SteadyState Duration="120" Power="0.95"/>
+    <SteadyState Duration="120" Power="0.85"/>
+    <SteadyState Duration="120" Power="0.95"/>
+    <SteadyState Duration="60" Power="1.2"/>
+    <SteadyState Duration="180" Power="0.95"/>
+    <SteadyState Duration="120" Power="0.85"/>
+    <SteadyState Duration="180" Power="0.95"/>
+    <SteadyState Duration="60" Power="1.2"/>
+    <SteadyState Duration="180" Power="0.95"/>
+    <SteadyState Duration="120" Power="0.85"/>
+    <SteadyState Duration="180" Power="0.95"/>
+    <SteadyState Duration="60" Power="1.2"/>
+    <SteadyState Duration="180" Power="0.95"/>
+    <SteadyState Duration="120" Power="0.85"/>
+    <SteadyState Duration="180" Power="0.95"/>
+    <SteadyState Duration="45" Power="1.3"/>
+    <SteadyState Duration="120" Power="1.05"/>
+    <SteadyState Duration="20" Power="2"/>
+    <Cooldown Duration="300" PowerLow="0.55" PowerHigh="0.35"/>
+  </workout>
+</workout_file>

@@ -1,0 +1,17 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Over-Unders &amp; Over-ATS</name>
+  <description>1hr 6min Zwift workout in Threshold, 66 stress points, mostly Tempo, with Lactate threshold efforts. Today we are doing a workout type that you've likely…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="720" PowerLow="0.45" PowerHigh="0.7"/>
+    <IntervalsT OnDuration="120" OffDuration="120" OnPower="0.8" OffPower="0.6" Repeat="3"/>
+    <IntervalsT OnDuration="120" OffDuration="60" OnPower="0.85" OffPower="1" Repeat="3"/>
+    <SteadyState Duration="300" Power="0.55"/>
+    <IntervalsT OnDuration="120" OffDuration="60" OnPower="0.85" OffPower="1" Repeat="3"/>
+    <SteadyState Duration="300" Power="0.55"/>
+    <IntervalsT OnDuration="120" OffDuration="60" OnPower="0.85" OffPower="1" Repeat="3"/>
+    <Cooldown Duration="300" PowerLow="0.55" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

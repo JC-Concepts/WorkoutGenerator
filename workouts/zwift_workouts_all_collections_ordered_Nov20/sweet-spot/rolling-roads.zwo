@@ -1,0 +1,26 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Rolling Roads</name>
+  <description>1hr 11min Zwift workout in Sweet Spot, 70 stress points, mostly Tempo. In today's workout, you will complete 3 x 15 minute blocks of Tempo, made up of…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="480" PowerLow="0.35" PowerHigh="0.95"/>
+    <SteadyState Duration="120" Power="0.45"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89"/>
+    <SteadyState Duration="10" Power="1.5"/>
+    <SteadyState Duration="300" Power="0.4"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89"/>
+    <SteadyState Duration="10" Power="1.5"/>
+    <SteadyState Duration="300" Power="0.4"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89"/>
+    <Ramp Duration="300" PowerLow="0.76" PowerHigh="0.89"/>
+    <SteadyState Duration="10" Power="1.5"/>
+    <Cooldown Duration="300" PowerLow="0.6" PowerHigh="0.35"/>
+  </workout>
+</workout_file>

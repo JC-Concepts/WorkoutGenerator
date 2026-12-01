@@ -1,0 +1,23 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Anaerobic Surge Stack</name>
+  <description>38min Zwift workout in 30-60 minutes to burn, 44 stress points, mostly Anaerobic capacity and Endurance. Six one-minute anaerobic surges with full…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="480" PowerLow="0.45" PowerHigh="0.7"/>
+    <SteadyState Duration="60" Power="1.35"/>
+    <SteadyState Duration="120" Power="0.45"/>
+    <SteadyState Duration="60" Power="1.35"/>
+    <SteadyState Duration="120" Power="0.45"/>
+    <SteadyState Duration="60" Power="1.35"/>
+    <SteadyState Duration="300" Power="0.45"/>
+    <SteadyState Duration="60" Power="1.35"/>
+    <SteadyState Duration="120" Power="0.45"/>
+    <SteadyState Duration="60" Power="1.35"/>
+    <SteadyState Duration="120" Power="0.45"/>
+    <SteadyState Duration="60" Power="1.35"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <Cooldown Duration="360" PowerLow="0.65" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

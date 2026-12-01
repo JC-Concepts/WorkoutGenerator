@@ -1,0 +1,15 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Endurance Double Shift</name>
+  <description>1hr 30min Zwift workout in 60-90 minutes to burn, 63 stress points, mostly Endurance. Two solid 30-minute blocks at steady endurance pace with recovery…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.45" PowerHigh="0.7"/>
+    <SteadyState Duration="1800" Power="0.68"/>
+    <SteadyState Duration="480" Power="0.5"/>
+    <SteadyState Duration="1800" Power="0.68"/>
+    <SteadyState Duration="180" Power="0.6"/>
+    <Cooldown Duration="540" PowerLow="0.65" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

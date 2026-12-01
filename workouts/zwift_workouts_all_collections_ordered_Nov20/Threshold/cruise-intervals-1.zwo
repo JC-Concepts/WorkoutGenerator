@@ -1,0 +1,22 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Cruise Intervals #1</name>
+  <description>55min Zwift workout in Threshold, 62 stress points, mostly Lactate threshold and Endurance, with VO2max efforts. Today's session consists of sustained…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.45" PowerHigh="0.75"/>
+    <IntervalsT OnDuration="30" OffDuration="30" OnPower="0.65" OffPower="0.89" Repeat="5"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <SteadyState Duration="30" Power="1.1"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.92" OffPower="0.97" Repeat="4"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="30" Power="1.1"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.92" OffPower="0.97" Repeat="4"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <SteadyState Duration="30" Power="1.1"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.92" OffPower="0.97" Repeat="4"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <Cooldown Duration="600" PowerLow="0.75" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

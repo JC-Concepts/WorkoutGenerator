@@ -1,0 +1,42 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Hang Ten</name>
+  <description>1hr Zwift workout in 60-90 minutes to burn, 65 stress points, mostly Tempo and Endurance, with VO2max efforts. Intervals that look like a wave. Surfs Up!</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.25" PowerHigh="0.6"/>
+    <SteadyState Duration="300" Power="0.6"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="90"/>
+    <SteadyState Duration="120" Power="0.8" Cadence="90"/>
+    <SteadyState Duration="60" Power="1.1" Cadence="90"/>
+    <SteadyState Duration="120" Power="0.8" Cadence="90"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="90"/>
+    <SteadyState Duration="120" Power="0.6" Cadence="85"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="60"/>
+    <SteadyState Duration="120" Power="0.8" Cadence="60"/>
+    <SteadyState Duration="60" Power="1.1" Cadence="60"/>
+    <SteadyState Duration="120" Power="0.8" Cadence="60"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="60"/>
+    <SteadyState Duration="120" Power="0.6" Cadence="85"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="90"/>
+    <SteadyState Duration="120" Power="0.8" Cadence="90"/>
+    <SteadyState Duration="60" Power="1.1" Cadence="90"/>
+    <SteadyState Duration="120" Power="0.8" Cadence="90"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="90"/>
+    <SteadyState Duration="120" Power="0.6" Cadence="85"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="60"/>
+    <SteadyState Duration="120" Power="0.8" Cadence="60"/>
+    <SteadyState Duration="60" Power="1.1" Cadence="60"/>
+    <SteadyState Duration="120" Power="0.8" Cadence="60"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="60"/>
+    <SteadyState Duration="120" Power="0.6" Cadence="85"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="100"/>
+    <SteadyState Duration="120" Power="0.8"/>
+    <SteadyState Duration="60" Power="1.1" Cadence="110"/>
+    <SteadyState Duration="120" Power="0.8"/>
+    <SteadyState Duration="60" Power="0.95" Cadence="90"/>
+    <SteadyState Duration="120" Power="0.6" Cadence="85"/>
+    <Cooldown Duration="300" PowerLow="0.6" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

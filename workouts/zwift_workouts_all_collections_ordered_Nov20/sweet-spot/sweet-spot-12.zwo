@@ -1,0 +1,19 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Sweet Spot 12</name>
+  <description>1hr 3min Zwift workout in Sweet Spot, 71 stress points, mostly Lactate threshold, with VO2max efforts. Time to challenge your ability to complete High…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="300" Power="0.5"/>
+    <IntervalsT OnDuration="10" OffDuration="50" OnPower="1.75" OffPower="0.5" Repeat="2" OnCadence="110" OffCadence="80"/>
+    <SteadyState Duration="120" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="60" Power="1.09" Cadence="95"/>
+    <SteadyState Duration="120" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="180" Power="1" Cadence="95"/>
+    <SteadyState Duration="180" Power="0.5" Cadence="85"/>
+    <IntervalsT OnDuration="720" OffDuration="180" OnPower="0.91" OffPower="0.61" Repeat="2" OnCadence="95" OffCadence="80"/>
+    <IntervalsT OnDuration="60" OffDuration="120" OnPower="1.06" OffPower="0.5" Repeat="4" OnCadence="95" OffCadence="80"/>
+    <SteadyState Duration="180" Power="0.5" Cadence="85"/>
+  </workout>
+</workout_file>

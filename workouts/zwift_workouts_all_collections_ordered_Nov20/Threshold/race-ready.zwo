@@ -1,0 +1,26 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Race Ready</name>
+  <description>32min Zwift workout in Threshold, 42 stress points, mostly Lactate threshold, with Anaerobic capacity efforts. This session is about race replication.</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="180" PowerLow="0.35" PowerHigh="0.55"/>
+    <SteadyState Duration="30" Power="1.5"/>
+    <SteadyState Duration="30" Power="0.55"/>
+    <SteadyState Duration="240" Power="0.95"/>
+    <SteadyState Duration="90" Power="0.55"/>
+    <SteadyState Duration="60" Power="1.15"/>
+    <SteadyState Duration="30" Power="0.55"/>
+    <SteadyState Duration="240" Power="0.95"/>
+    <SteadyState Duration="90" Power="0.55"/>
+    <SteadyState Duration="30" Power="1.5"/>
+    <SteadyState Duration="30" Power="0.55"/>
+    <SteadyState Duration="240" Power="0.95"/>
+    <SteadyState Duration="90" Power="0.55"/>
+    <SteadyState Duration="60" Power="1.15"/>
+    <SteadyState Duration="30" Power="0.55"/>
+    <SteadyState Duration="240" Power="0.95"/>
+    <Cooldown Duration="180" PowerLow="0.55" PowerHigh="0.35"/>
+  </workout>
+</workout_file>

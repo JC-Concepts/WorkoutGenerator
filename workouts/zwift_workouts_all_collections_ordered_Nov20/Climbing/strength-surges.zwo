@@ -1,0 +1,25 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Strength Surges</name>
+  <description>53min Zwift workout in Climbing, 50 stress points, mostly Endurance and Lactate threshold, with VO2max efforts. This session aims to replicate the…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.25" PowerHigh="0.75"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <SteadyState Duration="10" Power="1.09"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <Ramp Duration="300" PowerLow="0.65" PowerHigh="0.9" Cadence="70"/>
+    <SteadyState Duration="180" Power="0.92"/>
+    <SteadyState Duration="40" Power="1.15" Cadence="65"/>
+    <SteadyState Duration="240" Power="0.4"/>
+    <Ramp Duration="300" PowerLow="0.65" PowerHigh="0.9" Cadence="70"/>
+    <SteadyState Duration="180" Power="0.92"/>
+    <SteadyState Duration="40" Power="1.15" Cadence="65"/>
+    <SteadyState Duration="240" Power="0.4"/>
+    <Ramp Duration="300" PowerLow="0.65" PowerHigh="0.9" Cadence="70"/>
+    <SteadyState Duration="180" Power="0.9"/>
+    <SteadyState Duration="40" Power="1.15" Cadence="65"/>
+    <Cooldown Duration="360" PowerLow="0.55" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

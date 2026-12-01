@@ -1,0 +1,17 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Nino Schurter - Punchy Climbs</name>
+  <description>41min Zwift workout in Climbing, 49 stress points, mostly Lactate threshold, with VO2max efforts. Nino Schurter is arguably the greatest male…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.55" PowerHigh="0.75"/>
+    <SteadyState Duration="120" Power="0.55" Cadence="85"/>
+    <IntervalsT OnDuration="120" OffDuration="30" OnPower="0.93" OffPower="1.08" Repeat="3" OnCadence="90" OffCadence="75"/>
+    <SteadyState Duration="180" Power="0.55" Cadence="85"/>
+    <IntervalsT OnDuration="120" OffDuration="30" OnPower="0.93" OffPower="1.08" Repeat="3" OnCadence="90" OffCadence="100"/>
+    <SteadyState Duration="180" Power="0.55" Cadence="85"/>
+    <IntervalsT OnDuration="120" OffDuration="30" OnPower="0.93" OffPower="1.08" Repeat="3" OnCadence="90" OffCadence="75"/>
+    <Cooldown Duration="300" PowerLow="0.55" PowerHigh="0.35"/>
+  </workout>
+</workout_file>

@@ -1,0 +1,30 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Strength Endurance + Sweet Spot</name>
+  <description>45min Zwift workout in Climbing, 47 stress points, mostly Endurance and Lactate threshold. Todays session is all about Strength, cycling specific…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <SteadyState Duration="180" Power="0.6"/>
+    <SteadyState Duration="120" Power="0.7"/>
+    <SteadyState Duration="120" Power="0.8"/>
+    <SteadyState Duration="120" Power="0.9"/>
+    <SteadyState Duration="180" Power="0.5"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.75" Repeat="1" OnCadence="85" OffCadence="65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.75" Repeat="1" OnCadence="85" OffCadence="65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.75" Repeat="1" OnCadence="85" OffCadence="65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.75" Repeat="1" OnCadence="85" OffCadence="65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.75" Repeat="1" OnCadence="85" OffCadence="65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.75" Repeat="1" OnCadence="85" OffCadence="65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.75" Repeat="1" OnCadence="85" OffCadence="65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.75" Repeat="1" OnCadence="85" OffCadence="65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.75" Repeat="1" OnCadence="85" OffCadence="65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.75" Repeat="1" OnCadence="85" OffCadence="65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.75" Repeat="1" OnCadence="85" OffCadence="65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.75" Repeat="1" OnCadence="85" OffCadence="65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.75" Repeat="1" OnCadence="85" OffCadence="65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.75" Repeat="1" OnCadence="85" OffCadence="65"/>
+    <IntervalsT OnDuration="60" OffDuration="60" OnPower="0.9" OffPower="0.75" Repeat="1" OnCadence="85" OffCadence="65"/>
+    <SteadyState Duration="180" Power="0.5"/>
+  </workout>
+</workout_file>

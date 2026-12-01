@@ -1,0 +1,33 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Circus</name>
+  <description>1hr Zwift workout in 60-90 minutes to burn, 78 stress points, mostly Anaerobic capacity. Focused sets of microbursts that are seemingly random in terms…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.25" PowerHigh="0.75"/>
+    <SteadyState Duration="30" Power="0.95" Cadence="95"/>
+    <SteadyState Duration="30" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="30" Power="1.05" Cadence="105"/>
+    <SteadyState Duration="30" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="30" Power="1.15" Cadence="115"/>
+    <SteadyState Duration="30" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="120" Power="0.5" Cadence="85"/>
+    <IntervalsT OnDuration="15" OffDuration="15" OnPower="2" OffPower="0.5" Repeat="1" OnCadence="100" OffCadence="90"/>
+    <IntervalsT OnDuration="15" OffDuration="15" OnPower="1.5" OffPower="0.5" Repeat="18" OnCadence="100" OffCadence="90"/>
+    <IntervalsT OnDuration="15" OffDuration="15" OnPower="2" OffPower="0.5" Repeat="1" OnCadence="100" OffCadence="90"/>
+    <SteadyState Duration="300" Power="0.5" Cadence="90"/>
+    <IntervalsT OnDuration="15" OffDuration="15" OnPower="1.8" OffPower="0.5" Repeat="4" OnCadence="100" OffCadence="90"/>
+    <IntervalsT OnDuration="15" OffDuration="15" OnPower="1.6" OffPower="0.5" Repeat="6" OnCadence="100" OffCadence="90"/>
+    <IntervalsT OnDuration="15" OffDuration="15" OnPower="1.4" OffPower="0.5" Repeat="6" OnCadence="100" OffCadence="90"/>
+    <IntervalsT OnDuration="15" OffDuration="15" OnPower="1.2" OffPower="0.5" Repeat="4" OnCadence="100" OffCadence="90"/>
+    <SteadyState Duration="300" Power="0.5" Cadence="90"/>
+    <IntervalsT OnDuration="15" OffDuration="15" OnPower="2" OffPower="0.5" Repeat="2" OnCadence="100" OffCadence="90"/>
+    <IntervalsT OnDuration="15" OffDuration="15" OnPower="1.2" OffPower="0.5" Repeat="2" OnCadence="100" OffCadence="90"/>
+    <IntervalsT OnDuration="15" OffDuration="15" OnPower="1.5" OffPower="0.5" Repeat="6" OnCadence="100" OffCadence="90"/>
+    <IntervalsT OnDuration="15" OffDuration="15" OnPower="1.2" OffPower="0.5" Repeat="2" OnCadence="100" OffCadence="90"/>
+    <IntervalsT OnDuration="15" OffDuration="15" OnPower="2" OffPower="0.5" Repeat="2" OnCadence="100" OffCadence="90"/>
+    <IntervalsT OnDuration="15" OffDuration="15" OnPower="1.5" OffPower="0.5" Repeat="6" OnCadence="100" OffCadence="90"/>
+    <Cooldown Duration="300" PowerLow="0.5" PowerHigh="0.25"/>
+  </workout>
+</workout_file>

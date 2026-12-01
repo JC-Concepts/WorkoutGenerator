@@ -1,0 +1,35 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Twenty Torch</name>
+  <description>20min Zwift workout in 30 minutes to burn, 21 stress points, mostly Endurance and Tempo, with Lactate threshold efforts. You can do anything for 20min…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="180" PowerLow="0.65" PowerHigh="0.8"/>
+    <SteadyState Duration="30" Power="0.7"/>
+    <SteadyState Duration="60" Power="0.82"/>
+    <SteadyState Duration="20" Power="0.7"/>
+    <SteadyState Duration="45" Power="0.86"/>
+    <SteadyState Duration="20" Power="0.7"/>
+    <SteadyState Duration="30" Power="0.9"/>
+    <SteadyState Duration="20" Power="0.7"/>
+    <SteadyState Duration="15" Power="1.15"/>
+    <SteadyState Duration="90" Power="0.72"/>
+    <SteadyState Duration="60" Power="0.84"/>
+    <SteadyState Duration="20" Power="0.7"/>
+    <SteadyState Duration="45" Power="0.88"/>
+    <SteadyState Duration="20" Power="0.7"/>
+    <SteadyState Duration="30" Power="0.92"/>
+    <SteadyState Duration="20" Power="0.7"/>
+    <SteadyState Duration="15" Power="1.15"/>
+    <SteadyState Duration="90" Power="0.72"/>
+    <SteadyState Duration="60" Power="0.86"/>
+    <SteadyState Duration="20" Power="0.7"/>
+    <SteadyState Duration="45" Power="0.9"/>
+    <SteadyState Duration="20" Power="0.7"/>
+    <SteadyState Duration="30" Power="0.94"/>
+    <SteadyState Duration="20" Power="0.7"/>
+    <SteadyState Duration="15" Power="1.15"/>
+    <Cooldown Duration="180" PowerLow="0.7" PowerHigh="0.65"/>
+  </workout>
+</workout_file>

@@ -1,0 +1,13 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>No Nonsense</name>
+  <description>36min Zwift workout in 30-60 minutes to burn, 38 stress points, mostly Tempo, with Lactate threshold efforts. This workout is straight forward - you will…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="300" PowerLow="0.4" PowerHigh="1.05"/>
+    <SteadyState Duration="120" Power="0.5"/>
+    <IntervalsT OnDuration="360" OffDuration="120" OnPower="0.89" OffPower="0.51" Repeat="3"/>
+    <Cooldown Duration="300" PowerLow="0.7" PowerHigh="0.4"/>
+  </workout>
+</workout_file>

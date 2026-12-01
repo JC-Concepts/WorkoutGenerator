@@ -1,0 +1,23 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Tempo</name>
+  <description>1hr 22min Zwift workout in Sweet Spot, 79 stress points, mostly Tempo, with Lactate threshold efforts. Tempo training: the goal of this training is to…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.4" PowerHigh="0.73" Cadence="85"/>
+    <IntervalsT OnDuration="240" OffDuration="120" OnPower="0.88" OffPower="0.53" Repeat="4"/>
+    <SteadyState Duration="120" Power="0.53" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.86" Cadence="90"/>
+    <SteadyState Duration="180" Power="0.89" Cadence="100"/>
+    <SteadyState Duration="180" Power="0.53" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.89" Cadence="90"/>
+    <SteadyState Duration="180" Power="0.86" Cadence="100"/>
+    <SteadyState Duration="180" Power="0.53" Cadence="85"/>
+    <SteadyState Duration="180" Power="0.86" Cadence="90"/>
+    <SteadyState Duration="180" Power="0.89" Cadence="100"/>
+    <SteadyState Duration="180" Power="0.53" Cadence="85"/>
+    <IntervalsT OnDuration="60" OffDuration="180" OnPower="1" OffPower="0.53" Repeat="4" OnCadence="100" OffCadence="85"/>
+    <Cooldown Duration="180" PowerLow="0.53" PowerHigh="0.4" Cadence="85"/>
+  </workout>
+</workout_file>

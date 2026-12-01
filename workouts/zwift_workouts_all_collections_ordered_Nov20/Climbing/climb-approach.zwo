@@ -1,0 +1,28 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Climb Approach</name>
+  <description>49min Zwift workout in Climbing, 57 stress points, mostly Lactate threshold, with Anaerobic capacity efforts. Today's training is set up to mimic the…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.39" PowerHigh="0.95" Cadence="85"/>
+    <SteadyState Duration="110" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="10" Power="1.25" Cadence="100"/>
+    <SteadyState Duration="180" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="30" Power="1.2" Cadence="100"/>
+    <SteadyState Duration="15" Power="0.5"/>
+    <SteadyState Duration="300" Power="0.9" Cadence="75"/>
+    <SteadyState Duration="30" Power="1.3" Cadence="70"/>
+    <SteadyState Duration="300" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="30" Power="1.2" Cadence="100"/>
+    <SteadyState Duration="15" Power="0.5"/>
+    <SteadyState Duration="300" Power="0.92" Cadence="75"/>
+    <SteadyState Duration="30" Power="1.3" Cadence="100"/>
+    <SteadyState Duration="300" Power="0.5" Cadence="85"/>
+    <SteadyState Duration="30" Power="1.4" Cadence="100"/>
+    <SteadyState Duration="15" Power="0.5"/>
+    <SteadyState Duration="300" Power="1" Cadence="75"/>
+    <SteadyState Duration="60" Power="1.3" Cadence="70"/>
+    <Cooldown Duration="300" PowerLow="0.6" PowerHigh="0.4" Cadence="85"/>
+  </workout>
+</workout_file>

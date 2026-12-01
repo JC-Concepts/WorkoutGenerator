@@ -1,0 +1,21 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Threshold Hold Marathon</name>
+  <description>53min Zwift workout in 30-60 minutes to burn, 65 stress points, mostly Lactate threshold. Five solid threshold blocks with recovery between.</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="600" PowerLow="0.45" PowerHigh="0.7"/>
+    <SteadyState Duration="120" Power="0.9"/>
+    <SteadyState Duration="300" Power="1"/>
+    <SteadyState Duration="150" Power="0.55"/>
+    <SteadyState Duration="300" Power="1"/>
+    <SteadyState Duration="150" Power="0.55"/>
+    <SteadyState Duration="300" Power="1"/>
+    <SteadyState Duration="150" Power="0.55"/>
+    <SteadyState Duration="300" Power="1"/>
+    <SteadyState Duration="150" Power="0.55"/>
+    <SteadyState Duration="300" Power="1"/>
+    <Cooldown Duration="330" PowerLow="0.65" PowerHigh="0.45"/>
+  </workout>
+</workout_file>

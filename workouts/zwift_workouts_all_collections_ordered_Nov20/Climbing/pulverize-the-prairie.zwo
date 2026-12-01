@@ -1,0 +1,26 @@
+<workout_file>
+  <author>Zwift</author>
+  <name>Pulverize the Prairie</name>
+  <description>57min Zwift workout in Climbing, 65 stress points, mostly Lactate threshold, with Anaerobic capacity efforts. The final training week of the training…</description>
+  <sportType>bike</sportType>
+  <tags/>
+  <workout>
+    <Ramp Duration="420" PowerLow="0.45" PowerHigh="0.75"/>
+    <SteadyState Duration="180" Power="0.95"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <SteadyState Duration="20" Power="1.5"/>
+    <SteadyState Duration="20" Power="0.5"/>
+    <Ramp Duration="300" PowerLow="0.9" PowerHigh="1.04" Cadence="75"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <SteadyState Duration="30" Power="1.4"/>
+    <SteadyState Duration="30" Power="0.5"/>
+    <Ramp Duration="300" PowerLow="0.9" PowerHigh="1.04" Cadence="80"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <SteadyState Duration="60" Power="1.3"/>
+    <SteadyState Duration="60" Power="0.5"/>
+    <Ramp Duration="300" PowerLow="0.9" PowerHigh="1.04" Cadence="85"/>
+    <SteadyState Duration="300" Power="0.5"/>
+    <SteadyState Duration="300" Power="0.95"/>
+    <Cooldown Duration="180" PowerLow="0.5" PowerHigh="0.3"/>
+  </workout>
+</workout_file>
