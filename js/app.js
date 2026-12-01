@@ -127,7 +127,8 @@ class WorkoutApp {
             
             console.log('First workout segments:', remoteManifest.workouts[0].segments?.length || 0);
             
-            if (remoteManifest.version !== cachedVersion) {
+            const cachedCount = cachedManifest?.workouts?.length || 0;
+            if (remoteManifest.version !== cachedVersion || remoteManifest.workouts.length !== cachedCount) {
                 console.log(`New version available: ${remoteManifest.version} (cached: ${cachedVersion})`);
                 this.workouts = remoteManifest.workouts || [];
                 this.storage.cacheManifest(remoteManifest);

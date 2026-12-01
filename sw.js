@@ -1,4 +1,4 @@
-const CACHE_NAME = 'workout-generator-v2';
+const CACHE_NAME = 'workout-generator-v3';
 const ASSETS_TO_CACHE = [
     '/WorkoutGenerator/',
     '/WorkoutGenerator/index.html',
@@ -49,6 +49,23 @@ self.addEventListener('fetch', (event) => {
     // Skip cross-origin requests except for GitHub
     if (!event.request.url.startsWith(self.location.origin) && 
         !event.request.url.includes('githubusercontent.com')) {
+        return;
+    }
+
+    // Always fetch workouts.json from the network so new workouts show up
+    if (event.request.url.includes('workouts.json')) {
+        event.respondWith(
+            fetch(event.request)
+                .then((response) => {
+                    if (response && response.status === 200) {
+                        const responseToCache = response.clone();
+                        caches.open(CACHE_NAME)
+                            .then((cache) => cache.put(event.request, responseToCache));
+                    }
+                    return response;
+                })
+                .catch(() => caches.match(event.request))
+        );
         return;
     }
 
