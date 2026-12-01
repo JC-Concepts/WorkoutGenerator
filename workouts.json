@@ -1,6 +1,6 @@
 {
   "version": "2026.12.01",
-  "lastUpdated": "2026-12-01T01:26:43.597619",
+  "lastUpdated": "2026-12-01T01:33:13.391477",
   "workouts": [
     {
       "id": "workout_0001",
@@ -108526,8 +108526,8 @@
         {
           "duration": 600,
           "power": 55,
-          "powerLow": 45,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 45,
           "type": "Cooldown"
         }
       ]
@@ -108930,8 +108930,8 @@
         {
           "duration": 600,
           "power": 55,
-          "powerLow": 45,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 45,
           "type": "Cooldown"
         }
       ]
@@ -109520,8 +109520,8 @@
         {
           "duration": 600,
           "power": 55,
-          "powerLow": 45,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 45,
           "type": "Cooldown"
         }
       ]
@@ -109550,8 +109550,8 @@
         {
           "duration": 600,
           "power": 55,
-          "powerLow": 45,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 45,
           "type": "Cooldown"
         }
       ]
@@ -109636,8 +109636,8 @@
         {
           "duration": 600,
           "power": 55,
-          "powerLow": 45,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 45,
           "type": "Cooldown"
         }
       ]
@@ -109680,8 +109680,8 @@
         {
           "duration": 600,
           "power": 55,
-          "powerLow": 45,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 45,
           "type": "Cooldown"
         }
       ]
@@ -109710,8 +109710,8 @@
         {
           "duration": 600,
           "power": 55,
-          "powerLow": 45,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 45,
           "type": "Cooldown"
         }
       ]
@@ -109880,8 +109880,8 @@
         {
           "duration": 600,
           "power": 55,
-          "powerLow": 45,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 45,
           "type": "Cooldown"
         }
       ]
@@ -109980,8 +109980,8 @@
         {
           "duration": 600,
           "power": 55,
-          "powerLow": 45,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 45,
           "type": "Cooldown"
         }
       ]
@@ -152736,8 +152736,8 @@
         {
           "duration": 300,
           "power": 58,
-          "powerLow": 50,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -153402,8 +153402,8 @@
         {
           "duration": 300,
           "power": 58,
-          "powerLow": 50,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -153502,8 +153502,8 @@
         {
           "duration": 600,
           "power": 55,
-          "powerLow": 45,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 45,
           "type": "Cooldown"
         }
       ]
@@ -153767,8 +153767,8 @@
         {
           "duration": 300,
           "power": 55,
-          "powerLow": 45,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 45,
           "type": "Cooldown"
         }
       ]
@@ -154093,8 +154093,8 @@
         {
           "duration": 600,
           "power": 58,
-          "powerLow": 50,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -154207,8 +154207,8 @@
         {
           "duration": 600,
           "power": 55,
-          "powerLow": 45,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 45,
           "type": "Cooldown"
         }
       ]
@@ -154321,8 +154321,8 @@
         {
           "duration": 300,
           "power": 55,
-          "powerLow": 45,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 45,
           "type": "Cooldown"
         }
       ]
@@ -154505,8 +154505,8 @@
         {
           "duration": 600,
           "power": 58,
-          "powerLow": 50,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -154626,8 +154626,8 @@
         {
           "duration": 300,
           "power": 58,
-          "powerLow": 50,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -155103,8 +155103,8 @@
         {
           "duration": 600,
           "power": 58,
-          "powerLow": 50,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -155343,8 +155343,8 @@
         {
           "duration": 600,
           "power": 70,
-          "powerLow": 65,
-          "powerHigh": 75,
+          "powerLow": 75,
+          "powerHigh": 65,
           "type": "Cooldown"
         }
       ]
@@ -155785,8 +155785,8 @@
         {
           "duration": 600,
           "power": 58,
-          "powerLow": 50,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -157351,8 +157351,8 @@
         {
           "duration": 300,
           "power": 58,
-          "powerLow": 50,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -157451,8 +157451,8 @@
         {
           "duration": 600,
           "power": 58,
-          "powerLow": 50,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -157565,8 +157565,8 @@
         {
           "duration": 420,
           "power": 58,
-          "powerLow": 50,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -157865,8 +157865,8 @@
         {
           "duration": 360,
           "power": 58,
-          "powerLow": 50,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -159530,8 +159530,8 @@
         {
           "duration": 600,
           "power": 70,
-          "powerLow": 65,
-          "powerHigh": 75,
+          "powerLow": 75,
+          "powerHigh": 65,
           "type": "Cooldown"
         }
       ]
@@ -159644,8 +159644,8 @@
         {
           "duration": 360,
           "power": 58,
-          "powerLow": 50,
-          "powerHigh": 65,
+          "powerLow": 65,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -239537,8 +239537,8 @@
         {
           "duration": 300,
           "power": 55,
-          "powerLow": 50,
-          "powerHigh": 60,
+          "powerLow": 60,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -239637,8 +239637,8 @@
         {
           "duration": 300,
           "power": 55,
-          "powerLow": 50,
-          "powerHigh": 60,
+          "powerLow": 60,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -239716,8 +239716,8 @@
         {
           "duration": 300,
           "power": 55,
-          "powerLow": 50,
-          "powerHigh": 60,
+          "powerLow": 60,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -239900,8 +239900,8 @@
         {
           "duration": 420,
           "power": 55,
-          "powerLow": 50,
-          "powerHigh": 60,
+          "powerLow": 60,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -239965,8 +239965,8 @@
         {
           "duration": 300,
           "power": 55,
-          "powerLow": 50,
-          "powerHigh": 60,
+          "powerLow": 60,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -240037,8 +240037,8 @@
         {
           "duration": 300,
           "power": 55,
-          "powerLow": 50,
-          "powerHigh": 60,
+          "powerLow": 60,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -240144,8 +240144,8 @@
         {
           "duration": 420,
           "power": 55,
-          "powerLow": 50,
-          "powerHigh": 60,
+          "powerLow": 60,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -240258,8 +240258,8 @@
         {
           "duration": 300,
           "power": 55,
-          "powerLow": 50,
-          "powerHigh": 60,
+          "powerLow": 60,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -240737,8 +240737,8 @@
         {
           "duration": 480,
           "power": 58,
-          "powerLow": 55,
-          "powerHigh": 60,
+          "powerLow": 60,
+          "powerHigh": 55,
           "type": "Cooldown"
         }
       ]
@@ -242547,8 +242547,8 @@
         {
           "duration": 300,
           "power": 55,
-          "powerLow": 50,
-          "powerHigh": 60,
+          "powerLow": 60,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -242633,8 +242633,8 @@
         {
           "duration": 300,
           "power": 55,
-          "powerLow": 50,
-          "powerHigh": 60,
+          "powerLow": 60,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -242754,8 +242754,8 @@
         {
           "duration": 300,
           "power": 55,
-          "powerLow": 50,
-          "powerHigh": 60,
+          "powerLow": 60,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -242826,8 +242826,8 @@
         {
           "duration": 300,
           "power": 55,
-          "powerLow": 50,
-          "powerHigh": 60,
+          "powerLow": 60,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -242898,8 +242898,8 @@
         {
           "duration": 300,
           "power": 55,
-          "powerLow": 50,
-          "powerHigh": 60,
+          "powerLow": 60,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
@@ -242984,8 +242984,8 @@
         {
           "duration": 300,
           "power": 55,
-          "powerLow": 50,
-          "powerHigh": 60,
+          "powerLow": 60,
+          "powerHigh": 50,
           "type": "Cooldown"
         }
       ]
