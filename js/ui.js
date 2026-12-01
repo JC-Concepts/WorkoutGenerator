@@ -216,9 +216,14 @@ class UIManager {
             return;
         }
         
-        // Build chart data
-        const data = segments.map(seg => seg.power || 0);
+        // Build chart data - ramps contribute both endpoints so the slope is visible
         const totalDuration = segments.reduce((sum, seg) => sum + seg.duration, 0);
+        const data = segments.flatMap(seg =>
+            seg.powerLow !== null && seg.powerLow !== undefined &&
+            seg.powerHigh !== null && seg.powerHigh !== undefined
+                ? [seg.powerLow, seg.powerHigh]
+                : [seg.power || 0]
+        );
         
         // Zone colors
         const getZoneColor = (power) => {
@@ -245,14 +250,22 @@ class UIManager {
         let currentX = padding.left;
         let bars = '';
         
-        segments.forEach((seg, i) => {
+        segments.forEach((seg) => {
             const barWidth = (seg.duration / totalDuration) * chartWidth;
-            const power = seg.power || 0;
-            const barHeight = (power / maxPower) * chartHeight;
-            const y = padding.top + chartHeight - barHeight;
-            const color = getZoneColor(power);
-            
-            bars += `<rect x="${currentX}" y="${y}" width="${barWidth}" height="${barHeight}" fill="${color}" />`;
+            const hasRange = seg.powerLow !== null && seg.powerLow !== undefined &&
+                             seg.powerHigh !== null && seg.powerHigh !== undefined;
+            const low = hasRange ? seg.powerLow : (seg.power || 0);
+            const high = hasRange ? seg.powerHigh : (seg.power || 0);
+            const yLow = yScale(low) + padding.top;
+            const yHigh = yScale(high) + padding.top;
+            const yBottom = padding.top + chartHeight;
+            const color = getZoneColor(high);
+
+            if (low !== high) {
+                bars += `<polygon points="${currentX},${yLow} ${currentX + barWidth},${yHigh} ${currentX + barWidth},${yBottom} ${currentX},${yBottom}" fill="${color}" />`;
+            } else {
+                bars += `<rect x="${currentX}" y="${yLow}" width="${barWidth}" height="${yBottom - yLow}" fill="${color}" />`;
+            }
             currentX += barWidth;
         });
         
@@ -275,7 +288,7 @@ class UIManager {
         // Grid lines
         let gridLines = '';
         for (let p = 25; p < maxPower; p += 25) {
-            const y = padding.top + (chartHeight - (p / maxPower) * chartHeight);
+            const y = yScale(p) + padding.top;
             gridLines += `<line x1="${padding.left}" y1="${y}" x2="${width - padding.right}" y2="${y}" stroke="#334155" stroke-width="1" />`;
         }
         
