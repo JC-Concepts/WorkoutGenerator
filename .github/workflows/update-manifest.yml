@@ -27,17 +27,6 @@ jobs:
           echo "---"
           ls -la WOdb/ 2>/dev/null || echo "WOdb not found"
 
-      - name: Create workouts directory and copy files
-        run: |
-          mkdir -p workouts
-          if [ -d "WOdb/zwift_workouts_all_collections_ordered_Nov20" ]; then
-            cp -r WOdb/zwift_workouts_all_collections_ordered_Nov20/* workouts/
-          elif [ -d "WOdb" ]; then
-            cp -r WOdb/* workouts/
-          fi
-          echo "Workouts directory:"
-          ls workouts/ | head -5
-
       - name: Generate manifest
         run: python scripts/generate_manifest.py
 

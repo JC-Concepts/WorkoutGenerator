@@ -68,6 +68,82 @@ def get_primary_zone(power_values):
             return zone
     return 4
 
+def parse_workout_steps(parent, total_duration, power_values, segments, repeat=1):
+    """Recursively parse workout steps, expanding RepeatGroup and IntervalsT."""
+    for elem in parent:
+        tag = elem.tag
+        if tag == 'RepeatGroup':
+            # In .zwo format, RepeatGroup has a child <Repeat GroupSize="N"> containing steps
+            for child in elem:
+                if child.tag == 'Repeat':
+                    group_size = int(float(child.get('GroupSize', child.get('groupSize', 1))))
+                    parse_workout_steps(child, total_duration, power_values, segments, repeat * group_size)
+                else:
+                    parse_workout_steps(child, total_duration, power_values, segments, repeat)
+        elif tag == 'IntervalsT':
+            on_dur = float(elem.get('OnDuration', elem.get('onDuration', 0)) or 0)
+            off_dur = float(elem.get('OffDuration', elem.get('offDuration', 0)) or 0)
+            rep = int(float(elem.get('Repeat', elem.get('repeat', 1)) or 1))
+            
+            on_power_raw = elem.get('OnPower', elem.get('onPower'))
+            off_power_raw = elem.get('OffPower', elem.get('offPower'))
+            
+            on_power = float(on_power_raw) * 100 if on_power_raw else 0
+            off_power = float(off_power_raw) * 100 if off_power_raw else 0
+            
+            for _ in range(rep * repeat):
+                if on_dur > 0:
+                    total_duration[0] += int(round(on_dur))
+                    power_values.append(on_power)
+                    segments.append({
+                        'duration': int(round(on_dur)),
+                        'power': round(on_power),
+                        'powerLow': round(on_power),
+                        'powerHigh': round(on_power),
+                        'type': tag
+                    })
+                if off_dur > 0:
+                    total_duration[0] += int(round(off_dur))
+                    power_values.append(off_power)
+                    segments.append({
+                        'duration': int(round(off_dur)),
+                        'power': round(off_power),
+                        'powerLow': round(off_power),
+                        'powerHigh': round(off_power),
+                        'type': tag
+                    })
+        else:
+            duration_raw = elem.get('Duration', elem.get('duration', 0)) or 0
+            duration = int(round(float(duration_raw) * repeat))
+            
+            power_raw = elem.get('Power', elem.get('power'))
+            power_low_raw = elem.get('PowerLow')
+            power_high_raw = elem.get('PowerHigh')
+            
+            try:
+                if power_raw:
+                    power = float(power_raw) * 100
+                elif power_low_raw and power_high_raw:
+                    power_low = float(power_low_raw) * 100
+                    power_high = float(power_high_raw) * 100
+                    power = (power_low + power_high) / 2
+                else:
+                    power = None
+            except (ValueError, TypeError):
+                power = None
+            
+            if duration > 0:
+                total_duration[0] += duration
+                if power is not None:
+                    power_values.append(power)
+                    segments.append({
+                        'duration': duration,
+                        'power': round(power),
+                        'powerLow': round(float(power_low_raw) * 100) if power_low_raw else None,
+                        'powerHigh': round(float(power_high_raw) * 100) if power_high_raw else None,
+                        'type': tag
+                    })
+
 def parse_zwo_file(file_path):
     """Parse .zwo file"""
     try:
@@ -91,47 +167,12 @@ def parse_zwo_file(file_path):
         if workout is None:
             return None
         
-        total_duration = 0
+        total_duration = [0]
         power_values = []
         segments = []
         
-        for elem in workout:
-            # Get duration from various attribute names (handle floats)
-            duration = elem.get('Duration') or elem.get('duration') or '0'
-            duration = int(float(duration)) if duration else 0
-            
-            # Get power from various attribute formats
-            power = elem.get('Power') or elem.get('power')
-            power_low_raw = elem.get('PowerLow')
-            power_high_raw = elem.get('PowerHigh')
-            
-            try:
-                if power:
-                    # Single power value
-                    power = float(power) * 100
-                elif power_low_raw and power_high_raw:
-                    # Range power (low and high)
-                    power_low = float(power_low_raw) * 100
-                    power_high = float(power_high_raw) * 100
-                    power = (power_low + power_high) / 2
-                else:
-                    power = None
-            except (ValueError, TypeError):
-                power = None
-            
-            if duration > 0:
-                total_duration += duration
-                
-                if power is not None:
-                    power_values.append(power)
-                    # Add segment
-                    segments.append({
-                        'duration': duration,
-                        'power': round(power),
-                        'powerLow': round(float(power_low_raw) * 100) if power_low_raw else None,
-                        'powerHigh': round(float(power_high_raw) * 100) if power_high_raw else None,
-                        'type': elem.tag
-                    })
+        parse_workout_steps(workout, total_duration, power_values, segments)
+        total_duration = total_duration[0]
         
         if not power_values:
             power_values = [0]
